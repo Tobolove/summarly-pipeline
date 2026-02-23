@@ -1,0 +1,36 @@
+{
+  "_comment": "Speaker-Mapping fuer Meeting-Transkripte. MUSS vor Pipeline-Start gepflegt werden!",
+  "_instructions": "Trage hier die echten Namen und Rollen der Sprecher ein",
+
+  "mappings": {
+    "SPEAKER_00": {
+      "name": "Martin von Euw",
+      "role": "Geschaeftsleitung",
+      "department": "GL"
+    },
+    "SPEAKER_01": {
+      "name": "SPEAKER_01",
+      "role": "unbekannt",
+      "department": "unbekannt"
+    },
+    "SPEAKER_02": {
+      "name": "SPEAKER_02",
+      "role": "unbekannt",
+      "department": "unbekannt"
+    },
+    "SPEAKER_03": {
+      "name": "Guenter Vogt",
+      "role": "Bereichsleiter",
+      "department": "Metering"
+    }
+  },
+
+  "known_persons": [
+    {"name": "Martin von Euw", "role": "Geschaeftsleitung", "present": true},
+    {"name": "Guenter Vogt", "role": "Bereichsleiter Metering", "present": true},
+    {"name": "Ingo", "role": "Vertrieb", "present": false, "note": "Pensionierung Ende Oktober"},
+    {"name": "Markus Neso", "role": "ehemaliger Mitarbeiter", "present": false},
+    {"name": "Andreas", "role": "Mitarbeiter", "present": true},
+    {"name": "David", "role": "Mitarbeiter", "present": false}
+  ]
+}

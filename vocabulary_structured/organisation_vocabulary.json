@@ -1,0 +1,139 @@
+[
+  {
+    "term": "Anschlussgesuch",
+    "kategorie": "Prozess",
+    "definition_kurz": "Antrag fuer Netzanschluss oder Leistungserhoehung.",
+    "preferred_tts": "„Anschlussgesuch“",
+    "stt_fehlhoerer": [
+      "Anschluss gesucht",
+      "Anschlusssgesuch"
+    ],
+    "tags": [
+      "prozess"
+    ]
+  },
+  {
+    "term": "A-B-C Priorisierung",
+    "term_canonical": "A/B/C Priorisierung",
+    "kategorie": "Organisation / Planung",
+    "definition_kurz": "Einteilung nach Wichtigkeit und Dringlichkeit.",
+    "preferred_tts": "„A-B-C Priorisierung“",
+    "tts_varianten": [
+      "A B C Priorisierung“ (mit Pausen)"
+    ],
+    "stt_varianten": [
+      "A/B/C",
+      "ABC",
+      "A B C Priorisierung"
+    ],
+    "stt_fehlhoerer": [
+      "ABS",
+      "APC",
+      "Abece“"
+    ],
+    "tags": [
+      "planung"
+    ]
+  },
+  {
+    "term": "Deadline",
+    "kategorie": "Organisation",
+    "definition_kurz": "Fixer Abgabetermin.",
+    "preferred_tts": "„Deadline“",
+    "stt_fehlhoerer": [
+      "Leitline",
+      "Date line"
+    ],
+    "tags": [
+      "planung"
+    ]
+  },
+  {
+    "term": "Verantwortlichkeiten",
+    "kategorie": "Organisation",
+    "definition_kurz": "Wer macht was.",
+    "preferred_tts": "„Verantwortlichkeiten“",
+    "stt_fehlhoerer": [
+      "Verantwortlichkeit",
+      "Verantwortung"
+    ],
+    "tags": [
+      "rollen"
+    ]
+  },
+  {
+    "term": "Executive Management",
+    "kategorie": "Organisation",
+    "definition_kurz": "Unternehmensleitung.",
+    "preferred_tts": "„Executive Management“ (deutsch gesprochen)",
+    "stt_fehlhoerer": [
+      "Exekutive Management",
+      "Executive Managment"
+    ],
+    "tags": [
+      "stakeholder"
+    ]
+  },
+  {
+    "term": "Netzanschlusspruefung",
+    "kategorie": "Prozess / Feature",
+    "definition_kurz": "Pruefung der Netzvertraeglichkeit neuer Verbraucher und Erzeuger im Niederspannungsnetz. (vivavis)",
+    "preferred_tts": "„Netzanschlusspruefung“",
+    "stt_fehlhoerer": [
+      "Netz Anschluss Pruefung"
+    ],
+    "tags": [
+      "prozess",
+      "feature"
+    ]
+  },
+  {
+    "term": "Bereitschaftsdienst",
+    "kategorie": "Betrieb",
+    "definition_kurz": "On-call Einsatzdienst im Netzbetrieb. (sgop.global)",
+    "preferred_tts": "„Bereitschaftsdienst“",
+    "stt_fehlhoerer": [
+      "Bereitschaft Dienst"
+    ],
+    "tags": [
+      "model"
+    ]
+  },
+  {
+    "term": "Zettelwirtschaft",
+    "kategorie": "Betrieb / Pain",
+    "definition_kurz": "Manuelle, papierbasierte Dokumentation. (sgop.global)",
+    "preferred_tts": "„Zettelwirtschaft“",
+    "stt_fehlhoerer": [
+      "Zettel Wirtschaft"
+    ],
+    "tags": [
+      "operations"
+    ]
+  },
+  {
+    "term": "Whistleblower Hinweisgebersystem",
+    "kategorie": "Compliance",
+    "definition_kurz": "Meldesystem fuer Hinweise. (vivavis)",
+    "preferred_tts": "„Whistleblower Hinweisgebersystem“",
+    "stt_fehlhoerer": [
+      "Wistleblower",
+      "Hinweisgeber System"
+    ],
+    "tags": [
+      "conversion"
+    ]
+  },
+  {
+    "term": "Versorgungssicherheit",
+    "kategorie": "Strategisch",
+    "definition_kurz": "Zuverlaessige Energieversorgung als Zielbild. (vivavis)",
+    "preferred_tts": "„Versorgungssicherheit“",
+    "stt_fehlhoerer": [
+      "Versorgung Sicherheit"
+    ],
+    "tags": [
+      "iot"
+    ]
+  }
+]

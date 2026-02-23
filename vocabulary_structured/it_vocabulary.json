@@ -1,0 +1,350 @@
+[
+  {
+    "term": "JWT",
+    "kategorie": "IT / Security",
+    "definition_kurz": "JSON Web Token fuer Authentifizierung.",
+    "preferred_tts": "„J-W-T“",
+    "stt_fehlhoerer": [
+      "JTV",
+      "Jot",
+      "JWD"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "Keycloak",
+    "kategorie": "IT / IAM",
+    "definition_kurz": "Identity- und Access-Management System.",
+    "preferred_tts": "„Ki-kloak“ (deutsch angenaehert)",
+    "tts_varianten": [
+      "Key-cloak“ (englischer)"
+    ],
+    "stt_fehlhoerer": [
+      "Kick-Clock",
+      "Keyclock"
+    ],
+    "tags": [
+      "iam"
+    ]
+  },
+  {
+    "term": "Cloudflare Tunnel",
+    "kategorie": "IT / Networking",
+    "definition_kurz": "Sicherer Tunnel-Zugang ins Heimnetz ohne Port-Forwarding.",
+    "preferred_tts": "„Cloudflare Tunnel“",
+    "stt_fehlhoerer": [
+      "Cloudflair",
+      "Cloudflare Tannell"
+    ],
+    "tags": [
+      "network"
+    ]
+  },
+  {
+    "term": "Docker Container",
+    "kategorie": "IT / DevOps",
+    "definition_kurz": "Isolierte Laufzeitumgebung fuer Services.",
+    "preferred_tts": "„Docker Container“",
+    "stt_fehlhoerer": [
+      "Doctor Container",
+      "Dockerkontainer"
+    ],
+    "tags": [
+      "devops"
+    ]
+  },
+  {
+    "term": "„Das ist ein starker Trust-Frame im Messaging.“ (vivavis)",
+    "term_canonical": "Kubernetes",
+    "kategorie": "IT / Plattform",
+    "definition_kurz": "Orchestrierungssystem fuer Container.",
+    "preferred_tts": "„Ku-ber-ne-tes“ (deutsch gesprochen)",
+    "tts_varianten": [
+      "Kju-ber-ne-ties“ (englischer, optional)"
+    ],
+    "stt_varianten": [
+      "Kubernetes",
+      "K8s"
+    ],
+    "stt_fehlhoerer": [
+      "Kubernetis",
+      "Kuberneters"
+    ],
+    "tags": [
+      "trust"
+    ]
+  },
+  {
+    "term": "K8s",
+    "kategorie": "IT / Abkuerzung",
+    "definition_kurz": "Kurzform fuer Kubernetes.",
+    "preferred_tts": "„K acht s“",
+    "stt_varianten": [
+      "K8s",
+      "k 8 s"
+    ],
+    "stt_fehlhoerer": [
+      "Kates",
+      "KAS"
+    ],
+    "synonyme": [
+      "Kubernetes"
+    ],
+    "tags": [
+      "k8s",
+      "platform"
+    ]
+  },
+  {
+    "term": "Kubernetes Cluster",
+    "kategorie": "IT / Plattform",
+    "definition_kurz": "Gesamtheit der K8s-Nodes plus Control Plane.",
+    "preferred_tts": "„Kubernetes Cluster“",
+    "stt_fehlhoerer": [
+      "Cluster als „Klauster“, „Klaster“"
+    ],
+    "tags": [
+      "k8s"
+    ]
+  },
+  {
+    "term": "Control Plane",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "Steuerungsebene des Clusters (API, Scheduler, etcd).",
+    "preferred_tts": "„Control Plane“",
+    "stt_fehlhoerer": [
+      "Kontrol Plan",
+      "Control Plain"
+    ],
+    "tags": [
+      "cluster",
+      "k8s"
+    ]
+  },
+  {
+    "term": "Node",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "Worker-Maschine im Cluster.",
+    "preferred_tts": "„Node“ ( >>> nicht „Knoten“ als Pflicht )",
+    "stt_fehlhoerer": [
+      "Note",
+      "Not"
+    ],
+    "tags": [
+      "k8s"
+    ]
+  },
+  {
+    "term": "Pod",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "Kleinste Ausfuehrungseinheit in Kubernetes.",
+    "preferred_tts": "„Pod“",
+    "stt_fehlhoerer": [
+      "Pot",
+      "Port"
+    ],
+    "tags": [
+      "k8s"
+    ]
+  },
+  {
+    "term": "Deployment",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "K8s-Ressource fuer Rollouts und Replikate.",
+    "preferred_tts": "„Deployment“",
+    "stt_fehlhoerer": [
+      "Deploiement",
+      "Deploymentt"
+    ],
+    "tags": [
+      "k8s"
+    ]
+  },
+  {
+    "term": "StatefulSet",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "K8s-Ressource fuer zustandsbehaftete Workloads.",
+    "preferred_tts": "„Stateful Set“",
+    "stt_fehlhoerer": [
+      "Stateful Said",
+      "State full"
+    ],
+    "tags": [
+      "k8s",
+      "release"
+    ]
+  },
+  {
+    "term": "Ingress",
+    "kategorie": "IT / K8s Networking",
+    "definition_kurz": "Routing von HTTP(S) Traffic in den Cluster.",
+    "preferred_tts": "„Ingress“ (deutsch gesprochen)",
+    "stt_fehlhoerer": [
+      "Ingresss",
+      "Ingrid"
+    ],
+    "tags": [
+      "k8s",
+      "storage"
+    ]
+  },
+  {
+    "term": "Ingress Controller",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "Komponente, die Ingress-Regeln umsetzt (z. B. NGINX).",
+    "preferred_tts": "„Ingress Controller“",
+    "stt_fehlhoerer": [
+      "Controller als „Kontroller“"
+    ],
+    "tags": [
+      "network",
+      "k8s"
+    ]
+  },
+  {
+    "term": "Service",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "Stabiler Endpoint fuer Pods.",
+    "preferred_tts": "„Service“",
+    "stt_fehlhoerer": [
+      "Survice",
+      "Servicee"
+    ],
+    "tags": [
+      "k8s",
+      "edge"
+    ]
+  },
+  {
+    "term": "Namespace",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "Logische Trennung im Cluster.",
+    "preferred_tts": "„Namespace“",
+    "stt_fehlhoerer": [
+      "Name Space"
+    ],
+    "tags": [
+      "k8s"
+    ]
+  },
+  {
+    "term": "ConfigMap",
+    "kategorie": "IT / K8s",
+    "definition_kurz": "Konfiguration ohne Secrets.",
+    "preferred_tts": "„Config Map“",
+    "stt_fehlhoerer": [
+      "Konfig Map",
+      "Configmap"
+    ],
+    "tags": [
+      "security",
+      "k8s"
+    ]
+  },
+  {
+    "term": "Helm",
+    "kategorie": "IT / Deployment",
+    "definition_kurz": "Paketmanager fuer Kubernetes.",
+    "preferred_tts": "„Helm“",
+    "stt_fehlhoerer": [
+      "Heln",
+      "Helmms"
+    ],
+    "tags": [
+      "k8s"
+    ]
+  },
+  {
+    "term": "GitOps",
+    "kategorie": "IT / Deployment",
+    "definition_kurz": "Betrieb via Git als Source of Truth.",
+    "preferred_tts": "„Git Ops“",
+    "stt_fehlhoerer": [
+      "Gidops",
+      "Gitob"
+    ],
+    "tags": [
+      "k8s",
+      "deploy"
+    ]
+  },
+  {
+    "term": "Environment Variables",
+    "kategorie": "DevOps",
+    "definition_kurz": "Konfiguration ueber Umgebungsvariablen.",
+    "preferred_tts": "„Environment Variables“",
+    "stt_fehlhoerer": [
+      "Environement",
+      "Variables als „Variabls“"
+    ],
+    "tags": [
+      "build"
+    ]
+  },
+  {
+    "term": ".env",
+    "kategorie": "Dev",
+    "definition_kurz": "Datei fuer lokale Umgebungsvariablen.",
+    "preferred_tts": "„Dot env“",
+    "stt_fehlhoerer": [
+      "Dot and",
+      "Dot M"
+    ],
+    "tags": [
+      "config"
+    ]
+  },
+  {
+    "term": "Middleware",
+    "kategorie": "Backend",
+    "definition_kurz": "Zwischenlogik in Request Pipeline.",
+    "preferred_tts": "„Middleware“",
+    "stt_fehlhoerer": [
+      "Middle Ware",
+      "Middelware"
+    ],
+    "tags": [
+      "backend"
+    ]
+  },
+  {
+    "term": "Blue Green Deployment",
+    "kategorie": "DevOps",
+    "definition_kurz": "Zwei Umgebungen, Umschalten ohne Downtime.",
+    "preferred_tts": "„Blue Green Deployment“",
+    "stt_fehlhoerer": [
+      "Blu Green",
+      "Blue Screen"
+    ],
+    "tags": [
+      "release"
+    ]
+  },
+  {
+    "term": "Canary Release",
+    "kategorie": "DevOps",
+    "definition_kurz": "Rollout an kleinen Traffic Anteil, dann hochfahren.",
+    "preferred_tts": "„Canary Release“",
+    "stt_fehlhoerer": [
+      "Kanari",
+      "Canary Realese"
+    ],
+    "tags": [
+      "deploy"
+    ]
+  },
+  {
+    "term": "Observability",
+    "kategorie": "DevOps",
+    "definition_kurz": "Sichtbarkeit durch Logs, Metrics, Traces.",
+    "preferred_tts": "„Observability“",
+    "stt_fehlhoerer": [
+      "Observe ability"
+    ],
+    "tags": [
+      "deploy"
+    ]
+  }
+]

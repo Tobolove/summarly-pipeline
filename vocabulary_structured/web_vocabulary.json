@@ -1,0 +1,510 @@
+[
+  {
+    "term": "„WAF und DDoS sind komplementaer.“",
+    "term_canonical": "Polling",
+    "kategorie": "Web / Architektur",
+    "definition_kurz": "Client fragt regelmaessig den Server nach Updates.",
+    "preferred_tts": "„Polling“ (deutsch gesprochen)",
+    "tts_varianten": [
+      "Poh-ling“, „Polling“ (kurz)"
+    ],
+    "stt_varianten": [
+      "Polling"
+    ],
+    "stt_fehlhoerer": [
+      "Pooling",
+      "Pulling"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "Long Polling",
+    "kategorie": "Web / Realtime",
+    "definition_kurz": "Anfrage bleibt offen, bis ein Update kommt oder Timeout.",
+    "preferred_tts": "„Long Polling“",
+    "stt_fehlhoerer": [
+      "Long Pooling",
+      "Launch Polling"
+    ],
+    "do_not_use": "„Pooling“ wenn Polling gemeint ist.",
+    "tags": [
+      "web",
+      "realtime"
+    ]
+  },
+  {
+    "term": "Session",
+    "kategorie": "Web / Auth",
+    "definition_kurz": "Zustand zwischen Requests, oft serverseitig.",
+    "preferred_tts": "„Session“",
+    "stt_fehlhoerer": [
+      "Seschon",
+      "Sessionn"
+    ],
+    "tags": [
+      "jwt"
+    ]
+  },
+  {
+    "term": "Cookie",
+    "kategorie": "Web / Browser",
+    "definition_kurz": "Browser speichert Daten pro Domain.",
+    "preferred_tts": "„Cookie“",
+    "stt_fehlhoerer": [
+      "Kuki",
+      "Kooky"
+    ],
+    "tags": [
+      "auth"
+    ]
+  },
+  {
+    "term": "Preflight",
+    "kategorie": "Web / CORS",
+    "definition_kurz": "OPTIONS Anfrage vor dem eigentlichen Request.",
+    "preferred_tts": "„Preflight“",
+    "stt_fehlhoerer": [
+      "Pre Flight",
+      "Prefight"
+    ],
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "term": "Webhook",
+    "kategorie": "Web / Integration",
+    "definition_kurz": "Server ruft eine URL auf, wenn etwas passiert.",
+    "preferred_tts": "„Webhook“",
+    "stt_fehlhoerer": [
+      "Web Hook",
+      "Webhug"
+    ],
+    "tags": [
+      "cors"
+    ]
+  },
+  {
+    "term": "Idempotenz",
+    "kategorie": "Web / Backend",
+    "definition_kurz": "Gleicher Request mehrfach ergibt gleichen Effekt.",
+    "preferred_tts": "„Idempotenz“",
+    "stt_fehlhoerer": [
+      "Idem Potenz",
+      "Idemponenz"
+    ],
+    "tags": [
+      "integration"
+    ]
+  },
+  {
+    "term": "SSE",
+    "kategorie": "Web / Realtime",
+    "definition_kurz": "Server-Sent Events, Server pusht Events ueber HTTP.",
+    "preferred_tts": "„S-S-E“",
+    "stt_fehlhoerer": [
+      "S E S",
+      "Esse"
+    ],
+    "tags": [
+      "backend"
+    ]
+  },
+  {
+    "term": "WebSocket",
+    "kategorie": "Web / Realtime",
+    "definition_kurz": "Bidirektionale Verbindung zwischen Client und Server.",
+    "preferred_tts": "„Websocket“",
+    "stt_fehlhoerer": [
+      "Web Socket",
+      "Websoket"
+    ],
+    "tags": [
+      "realtime"
+    ]
+  },
+  {
+    "term": "Streaming Response",
+    "kategorie": "Web / API",
+    "definition_kurz": "Antwort wird stueckweise gesendet.",
+    "preferred_tts": "„Streaming Response“",
+    "stt_fehlhoerer": [
+      "Stream in Response",
+      "Streaming Responsible"
+    ],
+    "tags": [
+      "realtime"
+    ]
+  },
+  {
+    "term": "REST API",
+    "kategorie": "Web / Backend",
+    "definition_kurz": "API nach REST Prinzipien, typischerweise HTTP JSON.",
+    "preferred_tts": "„Rest API“",
+    "tts_varianten": [
+      "R-E-S-T A-P-I“, „Rest Ey Pi Ai“"
+    ],
+    "stt_varianten": [
+      "API",
+      "Api",
+      "A P I",
+      "ey pi ai",
+      "a-p-i"
+    ],
+    "stt_fehlhoerer": [
+      "a b i",
+      "apy",
+      "eypi"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "Endpoint",
+    "kategorie": "Web",
+    "definition_kurz": "Konkrete URL fuer eine API Funktion.",
+    "preferred_tts": "„Endpoint“",
+    "stt_fehlhoerer": [
+      "End Point",
+      "Endpunkt"
+    ],
+    "synonyme": [
+      "Endpunkt"
+    ],
+    "tags": [
+      "api",
+      "backend"
+    ]
+  },
+  {
+    "term": "Route",
+    "kategorie": "Web / Frontend",
+    "definition_kurz": "Pfad im Frontend Routing oder Backend Routing.",
+    "preferred_tts": "„Route“",
+    "stt_fehlhoerer": [
+      "Rute",
+      "Root"
+    ],
+    "tags": [
+      "api"
+    ]
+  },
+  {
+    "term": "Query Parameter",
+    "kategorie": "Web",
+    "definition_kurz": "Parameter hinter dem Fragezeichen in der URL.",
+    "preferred_tts": "„Query Parameter“",
+    "stt_fehlhoerer": [
+      "Kerry Parameter",
+      "Query per Meter"
+    ],
+    "tags": [
+      "frontend",
+      "backend"
+    ]
+  },
+  {
+    "term": "Pagination",
+    "kategorie": "Web / UI",
+    "definition_kurz": "Aufteilung von Daten in Seiten.",
+    "preferred_tts": "„Pagination“",
+    "stt_fehlhoerer": [
+      "Pageination",
+      "Paginierung"
+    ],
+    "synonyme": [
+      "Paginierung"
+    ],
+    "tags": [
+      "api"
+    ]
+  },
+  {
+    "term": "Infinite Scroll",
+    "kategorie": "Web / UI",
+    "definition_kurz": "Nachladen beim Scrollen.",
+    "preferred_tts": "„Infinite Scroll“",
+    "stt_fehlhoerer": [
+      "Infinite Stroll",
+      "Infinity Scroll"
+    ],
+    "tags": [
+      "ui"
+    ]
+  },
+  {
+    "term": "Debounce",
+    "kategorie": "Web / Frontend",
+    "definition_kurz": "Verzoegert Eingaben, um Requests zu reduzieren.",
+    "preferred_tts": "„Debounce“",
+    "stt_fehlhoerer": [
+      "De-bounce",
+      "The Bounce"
+    ],
+    "tags": [
+      "ui"
+    ]
+  },
+  {
+    "term": "Throttle",
+    "kategorie": "Web / Frontend",
+    "definition_kurz": "Begrenzung der Ausfuehrungsrate.",
+    "preferred_tts": "„Throttle“",
+    "stt_fehlhoerer": [
+      "Trottel",
+      "Throttel"
+    ],
+    "tags": [
+      "frontend"
+    ]
+  },
+  {
+    "term": "Cache",
+    "kategorie": "Web",
+    "definition_kurz": "Zwischenspeicher fuer schnellere Zugriffe.",
+    "preferred_tts": "„Kaesch“ (deutsch)",
+    "tts_varianten": [
+      "Cash“ (toleriert)"
+    ],
+    "stt_fehlhoerer": [
+      "Cash",
+      "Catch"
+    ],
+    "tags": [
+      "frontend"
+    ]
+  },
+  {
+    "term": "CDN",
+    "kategorie": "Web / Delivery",
+    "definition_kurz": "Content Delivery Network.",
+    "preferred_tts": "„C-D-N“",
+    "stt_fehlhoerer": [
+      "CDN als Wort",
+      "C D M"
+    ],
+    "tags": [
+      "performance"
+    ]
+  },
+  {
+    "term": "Build",
+    "kategorie": "Web / Dev",
+    "definition_kurz": "Erzeugen eines deploybaren Artefakts.",
+    "preferred_tts": "„Build“",
+    "stt_fehlhoerer": [
+      "Bild",
+      "Built"
+    ],
+    "tags": [
+      "cdn"
+    ]
+  },
+  {
+    "term": "Bundle",
+    "kategorie": "Web / Frontend",
+    "definition_kurz": "Gebuendelter JS/CSS Output.",
+    "preferred_tts": "„Bundle“",
+    "stt_fehlhoerer": [
+      "Bandle",
+      "Buntel"
+    ],
+    "tags": [
+      "cicd"
+    ]
+  },
+  {
+    "term": "Code Splitting",
+    "kategorie": "Web / Frontend",
+    "definition_kurz": "Aufteilung des Bundles in Teile.",
+    "preferred_tts": "„Code Splitting“",
+    "stt_fehlhoerer": [
+      "Cold Splitting",
+      "Codesplitting"
+    ],
+    "tags": [
+      "frontend"
+    ]
+  },
+  {
+    "term": "Tree Shaking",
+    "kategorie": "Web / Frontend",
+    "definition_kurz": "Entfernt ungenutzten Code beim Build.",
+    "preferred_tts": "„Tree Shaking“",
+    "stt_fehlhoerer": [
+      "Three Shaking",
+      "Treeshaking"
+    ],
+    "tags": [
+      "performance"
+    ]
+  },
+  {
+    "term": "Frontend",
+    "kategorie": "Web",
+    "definition_kurz": "Benutzeroberflaeche im Browser oder App.",
+    "preferred_tts": "„Frontend“",
+    "stt_fehlhoerer": [
+      "Front End"
+    ],
+    "tags": [
+      "dev"
+    ]
+  },
+  {
+    "term": "Backend",
+    "kategorie": "Web",
+    "definition_kurz": "Serverlogik, Datenzugriff, Auth, APIs.",
+    "preferred_tts": "„Backend“",
+    "stt_fehlhoerer": [
+      "Back End"
+    ],
+    "tags": [
+      "frontend"
+    ]
+  },
+  {
+    "term": "Error Handling",
+    "kategorie": "Web",
+    "definition_kurz": "Systematisches Behandeln von Fehlern.",
+    "preferred_tts": "„Error Handling“",
+    "stt_fehlhoerer": [
+      "Arrow Handling",
+      "Error Händling"
+    ],
+    "tags": [
+      "backend"
+    ]
+  },
+  {
+    "term": "HTTP Status Code",
+    "kategorie": "Web / HTTP",
+    "definition_kurz": "Rueckgabecode wie 200, 401, 500.",
+    "preferred_tts": "„H-T-T-P Status Code“",
+    "stt_fehlhoerer": [
+      "Status Cold",
+      "Status Kot"
+    ],
+    "tags": [
+      "quality"
+    ]
+  },
+  {
+    "term": "Local Storage",
+    "term_canonical": "Cache",
+    "kategorie": "Web / Browser",
+    "definition_kurz": "Browser Speicher pro Domain, persistent.",
+    "preferred_tts": "„Cash“",
+    "tts_varianten": [
+      "Kaesch“ (toleriert)"
+    ],
+    "stt_varianten": [
+      "Cache",
+      "cash",
+      "kaesch"
+    ],
+    "stt_fehlhoerer": [
+      "catch",
+      "casch"
+    ],
+    "tags": [
+      "http"
+    ]
+  },
+  {
+    "term": "Session Storage",
+    "kategorie": "Web / Browser",
+    "definition_kurz": "Browser Speicher bis Tab geschlossen wird.",
+    "preferred_tts": "„Session Storage“",
+    "stt_fehlhoerer": [
+      "Seschon Storage"
+    ],
+    "tags": [
+      "browser",
+      "security"
+    ]
+  },
+  {
+    "term": "Reverse Proxy",
+    "kategorie": "Web / Infrastruktur",
+    "definition_kurz": "Proxy vor dem Backend, z. B. fuer TLS und Routing.",
+    "preferred_tts": "„Reverse Proxy“",
+    "stt_fehlhoerer": [
+      "Reverse Proxi",
+      "Rewers Proxy"
+    ],
+    "tags": [
+      "debug",
+      "security"
+    ]
+  },
+  {
+    "term": "Forwarded Headers",
+    "kategorie": "Web / Infrastruktur",
+    "definition_kurz": "Header, die Original-IP und Protokoll weitergeben.",
+    "preferred_tts": "„Forwarded Headers“",
+    "stt_fehlhoerer": [
+      "Forwaded",
+      "Forward Header"
+    ],
+    "tags": [
+      "infra"
+    ]
+  },
+  {
+    "term": "Caching Header",
+    "kategorie": "Web / Performance",
+    "definition_kurz": "Cache-Control, ETag, Expires und aehnliche.",
+    "preferred_tts": "„Caching Header“",
+    "stt_fehlhoerer": [
+      "Cashing Header",
+      "Catching Header"
+    ],
+    "tags": [
+      "http",
+      "infra"
+    ]
+  },
+  {
+    "term": "ETag",
+    "kategorie": "Web / HTTP",
+    "definition_kurz": "Kennung fuer Resource Version, fuer 304 Not Modified.",
+    "preferred_tts": "„E-Tag“",
+    "stt_fehlhoerer": [
+      "E tack",
+      "I tag"
+    ],
+    "tags": [
+      "performance"
+    ]
+  },
+  {
+    "term": "304 Not Modified",
+    "kategorie": "HTTP",
+    "definition_kurz": "Antwort, dass Cache Version noch gueltig ist.",
+    "preferred_tts": "„drei-null-vier not modified“",
+    "stt_fehlhoerer": [
+      "304 als „dreihundertvier“"
+    ],
+    "tags": [
+      "http"
+    ]
+  },
+  {
+    "term": "Feature Flag",
+    "kategorie": "Web / Release",
+    "definition_kurz": "Schalter fuer Features ohne Redeploy.",
+    "preferred_tts": "„Feature Flag“",
+    "stt_fehlhoerer": [
+      "Future Flag",
+      "Feature Flack"
+    ],
+    "tags": [
+      "api",
+      "infra"
+    ]
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "term": "Netzleitsystem",
+    "kategorie": "NLT / Leitsystem",
+    "definition_kurz": "Zentrales System zur Ueberwachung und Steuerung von Energienetzen.",
+    "definition_lang": "Hierarchisch aufgebautes Prozessleitsystem zur Fernueberwachung und Steuerung von Uebertragungs- und Verteilnetzen.",
+    "preferred_tts": "Netzleitsystem",
+    "stt_varianten": [
+      "Netzleitsystem",
+      "NLS",
+      "Leitsystem"
+    ],
+    "stt_fehlhoerer": [
+      "Netzleidsystem",
+      "Netzleitssystem",
+      "Netzleid System"
+    ],
+    "synonyme": [
+      "NLS",
+      "SCADA-System",
+      "Leitstellensystem"
+    ],
+    "tags": [
+      "nlt",
+      "scada",
+      "grid"
+    ]
+  },
+  {
+    "term": "SCADA",
+    "kategorie": "NLT / Leitsystem",
+    "definition_kurz": "Supervisory Control And Data Acquisition - System zur Prozessueberwachung.",
+    "definition_lang": "Netzleitsystem fuer die Ueberwachung und Steuerung industrieller Prozesse, besonders in der Energieversorgung.",
+    "preferred_tts": "S-C-A-D-A",
+    "tts_varianten": [
+      "Skada",
+      "Es-Ce-Ah-De-Ah"
+    ],
+    "stt_varianten": [
+      "SCADA",
+      "S-C-A-D-A",
+      "Skada"
+    ],
+    "stt_fehlhoerer": [
+      "Skater",
+      "Scata",
+      "Skader",
+      "Skata"
+    ],
+    "tags": [
+      "nlt",
+      "leitsystem",
+      "control"
+    ]
+  },
+  {
+    "term": "Fernwirktechnik",
+    "kategorie": "NLT / Kommunikation",
+    "definition_kurz": "Technik zur Fernuebertragung von Steuerbefehlen und Messwerten.",
+    "definition_lang": "Ermoeglicht die Kommunikation zwischen Schaltanlagen und der zentralen Netzleitstelle ueber grosse Distanzen.",
+    "preferred_tts": "Fernwirktechnik",
+    "stt_varianten": [
+      "Fernwirktechnik",
+      "Fernwirk Technik"
+    ],
+    "stt_fehlhoerer": [
+      "Fernwirk Techik",
+      "Fernwerktechnik",
+      "Fernfirktechnik"
+    ],
+    "tags": [
+      "nlt",
+      "kommunikation"
+    ]
+  },
+  {
+    "term": "RTU",
+    "kategorie": "NLT / Hardware",
+    "definition_kurz": "Remote Terminal Unit - Fernbedienungsterminal vor Ort.",
+    "definition_lang": "Geraet in Umspannwerken oder Schaltanlagen zur lokalen Datenerfassung und Steuerung, kommuniziert mit der Leitstelle.",
+    "preferred_tts": "R-T-U",
+    "tts_varianten": [
+      "Err-Te-Uh"
+    ],
+    "stt_varianten": [
+      "RTU",
+      "R-T-U",
+      "Remote Terminal Unit"
+    ],
+    "stt_fehlhoerer": [
+      "RTO",
+      "Artiu",
+      "Artu"
+    ],
+    "synonyme": [
+      "Remote Terminal Unit",
+      "Fernwirkunterstation"
+    ],
+    "tags": [
+      "nlt",
+      "hardware"
+    ]
+  },
+  {
+    "term": "Netzleitstelle",
+    "kategorie": "NLT / Organisation",
+    "definition_kurz": "Zentrale Ueberwachungs- und Steuerungsstelle fuer das Energienetz.",
+    "definition_lang": "Warte mit Visualisierung des Netzzustands, von der aus Schalthandlungen durchgefuehrt werden.",
+    "preferred_tts": "Netzleitstelle",
+    "stt_varianten": [
+      "Netzleitstelle",
+      "Leitstelle",
+      "Schaltleitung"
+    ],
+    "stt_fehlhoerer": [
+      "Netzleidstelle",
+      "Netsleitstelle",
+      "Netzleistelle"
+    ],
+    "synonyme": [
+      "Warte",
+      "Schaltleitung",
+      "Hauptschaltleitung",
+      "Dispatching"
+    ],
+    "tags": [
+      "nlt",
+      "organisation"
+    ]
+  },
+  {
+    "term": "Lastflussberechnung",
+    "kategorie": "NLT / Analytics",
+    "definition_kurz": "Berechnung der Leistungsfluesse im elektrischen Netz.",
+    "definition_lang": "Simulation zur Ermittlung von Spannungen, Stroemen und Leistungen an allen Netzknoten.",
+    "preferred_tts": "Lastflussberechnung",
+    "stt_varianten": [
+      "Lastflussberechnung",
+      "Lastfluss Berechnung",
+      "Load Flow"
+    ],
+    "stt_fehlhoerer": [
+      "Lastflus Berechnung",
+      "Lasstflussberechnung",
+      "Last Flussbrechnung"
+    ],
+    "synonyme": [
+      "Load Flow",
+      "Power Flow"
+    ],
+    "tags": [
+      "nlt",
+      "analytics"
+    ]
+  },
+  {
+    "term": "Schalthandlung",
+    "kategorie": "NLT / Betrieb",
+    "definition_kurz": "Gezieltes Oeffnen oder Schliessen von Schaltern im Netz.",
+    "definition_lang": "Betriebliche Massnahme zur Aenderung der Netztopologie, z.B. bei Wartung oder Stoerungen.",
+    "preferred_tts": "Schalthandlung",
+    "stt_varianten": [
+      "Schalthandlung",
+      "Schalt Handlung"
+    ],
+    "stt_fehlhoerer": [
+      "Schallthandlung",
+      "Schaldhandlung",
+      "Schaltandlung"
+    ],
+    "tags": [
+      "nlt",
+      "betrieb"
+    ]
+  },
+  {
+    "term": "HEO",
+    "kategorie": "NLT / Funktion",
+    "definition_kurz": "High-Level Operator - Erweiterte Operatorfunktionen.",
+    "definition_lang": "Fortgeschrittene Steuerungsfunktionen in Netzleitsystemen fuer komplexe Schalthandlungen.",
+    "preferred_tts": "H-E-O",
+    "stt_varianten": [
+      "HEO",
+      "H-E-O"
+    ],
+    "stt_fehlhoerer": [
+      "Heo",
+      "Hero",
+      "Hio"
+    ],
+    "tags": [
+      "nlt",
+      "funktion"
+    ]
+  },
+  {
+    "term": "Topologie",
+    "kategorie": "NLT / Modell",
+    "definition_kurz": "Darstellung der Netzstruktur und Verbindungen.",
+    "definition_lang": "Logische Abbildung des elektrischen Netzes mit allen Knoten, Leitungen und Schaltzustaenden.",
+    "preferred_tts": "Topologie",
+    "stt_varianten": [
+      "Topologie",
+      "Netz Topologie"
+    ],
+    "stt_fehlhoerer": [
+      "Topplogie",
+      "Topolgie",
+      "Topology"
+    ],
+    "tags": [
+      "nlt",
+      "modell"
+    ]
+  },
+  {
+    "term": "Grenzwertueberwachung",
+    "kategorie": "NLT / Funktion",
+    "definition_kurz": "Automatische Ueberwachung von Messwerten auf Grenzueberschreitungen.",
+    "definition_lang": "System alarmiert bei Ueber- oder Unterschreitung definierter Schwellwerte fuer Spannung, Strom etc.",
+    "preferred_tts": "Grenzwertüberwachung",
+    "stt_varianten": [
+      "Grenzwertueberwachung",
+      "Grenzwert Ueberwachung"
+    ],
+    "stt_fehlhoerer": [
+      "Grenzwert Ueberwagung",
+      "Grenswertueberwachung"
+    ],
+    "tags": [
+      "nlt",
+      "funktion",
+      "alarm"
+    ]
+  }
+]

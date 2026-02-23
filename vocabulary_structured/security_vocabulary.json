@@ -1,0 +1,468 @@
+[
+  {
+    "term": "End-to-End-Verschluesselung",
+    "kategorie": "Security",
+    "definition_kurz": "Verschluesselung ueber die gesamte Kommunikationsstrecke, z. B. via TLS. (vivavis)",
+    "preferred_tts": "„End to End Verschluesselung“",
+    "stt_fehlhoerer": [
+      "End to End Verschluesselungen"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "TLS 1.2 / TLS 1.3",
+    "kategorie": "Security / Standard",
+    "definition_kurz": "Verschluesselungsprotokolle fuer sicheren Datentransfer. (vivavis)",
+    "preferred_tts": "„T-L-S eins punkt zwei“ und „T-L-S eins punkt drei“",
+    "stt_fehlhoerer": [
+      "Tls",
+      "T-L-S 1 2 als „eins zwei“ ohne Punkt"
+    ],
+    "tags": [
+      "security",
+      "tls"
+    ]
+  },
+  {
+    "term": "ISO 27001",
+    "kategorie": "Security / Standard",
+    "definition_kurz": "Standard fuer Informationssicherheits-Management, als Anforderung genannt. (vivavis)",
+    "preferred_tts": "„I-S-O zwei-sieben-null-null-eins“",
+    "stt_fehlhoerer": [
+      "ISO 2701",
+      "ISO 2700"
+    ],
+    "tags": [
+      "security",
+      "compliance"
+    ]
+  },
+  {
+    "term": "OT-Sicherheit",
+    "kategorie": "Security",
+    "definition_kurz": "Schutz von OT-Systemen, Betrieb, Verfuegbarkeit, Integritaet. (vivavis)",
+    "preferred_tts": "„O-T Sicherheit“",
+    "stt_fehlhoerer": [
+      "O D Sicherheit",
+      "OT Sicherheiten"
+    ],
+    "tags": [
+      "ot"
+    ]
+  },
+  {
+    "term": "Operational Technology-Security Bulletin",
+    "kategorie": "Security / Kommunikation",
+    "definition_kurz": "Bulletin-Format fuer OT-Security Updates. (vivavis)",
+    "preferred_tts": "„Operational Technology Security Bulletin“",
+    "stt_fehlhoerer": [
+      "Security Bolletin",
+      "Bulletin als „Bullitin“"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "RBAC",
+    "kategorie": "Security / IAM",
+    "definition_kurz": "Role-Based Access Control.",
+    "preferred_tts": "„R-B-A-C“",
+    "stt_fehlhoerer": [
+      "RBAC als „Reebak“, RBDC"
+    ],
+    "tags": [
+      "k8s",
+      "governance"
+    ]
+  },
+  {
+    "term": "Service Account",
+    "kategorie": "Security / K8s",
+    "definition_kurz": "Identitaet fuer Workloads im Cluster.",
+    "preferred_tts": "„Service Account“",
+    "stt_fehlhoerer": [
+      "Service Acount",
+      "Server Account"
+    ],
+    "tags": [
+      "security",
+      "iam"
+    ]
+  },
+  {
+    "term": "Secret",
+    "kategorie": "Security / K8s",
+    "definition_kurz": "Ablage sensibler Werte (Keys, Passwoerter).",
+    "preferred_tts": "„Secret“",
+    "stt_fehlhoerer": [
+      "Seacret",
+      "Secrette"
+    ],
+    "tags": [
+      "k8s",
+      "security"
+    ]
+  },
+  {
+    "term": "Azure WAF",
+    "kategorie": "Security / Edge",
+    "definition_kurz": "Web Application Firewall in Azure.",
+    "preferred_tts": "„Azure W-A-F“ oder „Aschur W-A-F“",
+    "stt_varianten": [
+      "Azure WAF",
+      "WAF"
+    ],
+    "stt_fehlhoerer": [
+      "Wave",
+      "Waff",
+      "WAFf"
+    ],
+    "tags": [
+      "azure",
+      "k8s"
+    ]
+  },
+  {
+    "term": "WAF",
+    "kategorie": "Security",
+    "definition_kurz": "Web Application Firewall.",
+    "preferred_tts": "„W-A-F“",
+    "stt_fehlhoerer": [
+      "Waff",
+      "Wave"
+    ],
+    "tags": [
+      "security",
+      "waf"
+    ]
+  },
+  {
+    "term": "DDoS Protection",
+    "kategorie": "Security",
+    "definition_kurz": "Schutz gegen Ueberlastangriffe.",
+    "preferred_tts": "„D-D-O-S Protection“",
+    "stt_fehlhoerer": [
+      "Ddos als „Didos“, „DDoS“ als Wort"
+    ],
+    "tags": [
+      "azure",
+      "cdn"
+    ]
+  },
+  {
+    "term": "Token",
+    "kategorie": "Security / Auth",
+    "definition_kurz": "Digitale Berechtigung, meist zeitlich begrenzt.",
+    "preferred_tts": "„Token“",
+    "stt_fehlhoerer": [
+      "Tocken",
+      "Dokken"
+    ],
+    "tags": [
+      "realtime"
+    ]
+  },
+  {
+    "term": "Access Token",
+    "kategorie": "Security / OAuth",
+    "definition_kurz": "Kurzlebiges Token fuer API Calls.",
+    "preferred_tts": "„Access Token“",
+    "stt_fehlhoerer": [
+      "Axis Token",
+      "Excess Token"
+    ],
+    "tags": [
+      "auth",
+      "security"
+    ]
+  },
+  {
+    "term": "Refresh Token",
+    "kategorie": "Security / OAuth",
+    "definition_kurz": "Token fuer das Erneuern eines Access Tokens.",
+    "preferred_tts": "„Refresh Token“",
+    "stt_fehlhoerer": [
+      "Refrash",
+      "Refresh Tocken"
+    ],
+    "tags": [
+      "oauth"
+    ]
+  },
+  {
+    "term": "Bearer Token",
+    "kategorie": "Security / HTTP",
+    "definition_kurz": "Token im Header als „Bearer …“.",
+    "preferred_tts": "„Bearer Token“",
+    "stt_fehlhoerer": [
+      "Berrer",
+      "Barrier Token"
+    ],
+    "tags": [
+      "jwt"
+    ]
+  },
+  {
+    "term": "OAuth",
+    "kategorie": "Security / Standard",
+    "definition_kurz": "Protokoll fuer delegierte Autorisierung.",
+    "preferred_tts": "„O-Auth“ (deutsch)",
+    "tts_varianten": [
+      "Oh-auth“"
+    ],
+    "stt_fehlhoerer": [
+      "Oaf",
+      "Oath"
+    ],
+    "tags": [
+      "http",
+      "auth"
+    ]
+  },
+  {
+    "term": "OIDC",
+    "kategorie": "Security / Standard",
+    "definition_kurz": "OpenID Connect, Identitaetsschicht ueber OAuth.",
+    "preferred_tts": "„O-I-D-C“",
+    "stt_fehlhoerer": [
+      "ODC",
+      "OIDC als Wort"
+    ],
+    "tags": [
+      "oauth"
+    ]
+  },
+  {
+    "term": "ID Token",
+    "kategorie": "Security / OIDC",
+    "definition_kurz": "Token mit Identitaetsinformationen des Users.",
+    "preferred_tts": "„I-D Token“",
+    "stt_fehlhoerer": [
+      "Edi Token",
+      "IT Token"
+    ],
+    "tags": [
+      "oidc"
+    ]
+  },
+  {
+    "term": "Scope",
+    "kategorie": "Security / OAuth",
+    "definition_kurz": "Berechtigungspaket im Token.",
+    "preferred_tts": "„Scope“ (deutsch gesprochen)",
+    "stt_fehlhoerer": [
+      "Skop",
+      "Scopee",
+      "Skope"
+    ],
+    "tags": [
+      "oidc"
+    ]
+  },
+  {
+    "term": "Claim",
+    "kategorie": "Security / JWT",
+    "definition_kurz": "Datenfeld im Token, z. B. Rolle, UserID, Ablauf.",
+    "preferred_tts": "„Claim“",
+    "stt_fehlhoerer": [
+      "Kleim",
+      "Claimms"
+    ],
+    "tags": [
+      "oauth"
+    ]
+  },
+  {
+    "term": "HttpOnly",
+    "kategorie": "Web / Security",
+    "definition_kurz": "Cookie Flag, verhindert JavaScript Zugriff.",
+    "preferred_tts": "„H-T-T-P Only“",
+    "stt_fehlhoerer": [
+      "HTTP Olli",
+      "Only"
+    ],
+    "tags": [
+      "browser",
+      "security"
+    ]
+  },
+  {
+    "term": "SameSite",
+    "kategorie": "Web / Security",
+    "definition_kurz": "Cookie Policy gegen CSRF.",
+    "preferred_tts": "„Same Site“",
+    "stt_fehlhoerer": [
+      "Same Seit",
+      "Seemside"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "CSRF",
+    "kategorie": "Security",
+    "definition_kurz": "Cross-Site Request Forgery.",
+    "preferred_tts": "„C-S-R-F“",
+    "stt_fehlhoerer": [
+      "CRSF",
+      "C S R F als Wort"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "CORS",
+    "kategorie": "Web / Security",
+    "definition_kurz": "Browser-Regeln fuer Cross-Origin Requests.",
+    "preferred_tts": "„C-O-R-S“",
+    "stt_fehlhoerer": [
+      "Course",
+      "Kors"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "Rate Limit",
+    "kategorie": "Web / Security",
+    "definition_kurz": "Begrenzung der Request Rate.",
+    "preferred_tts": "„Rate Limit“",
+    "stt_fehlhoerer": [
+      "Raid Limit",
+      "Red Limit"
+    ],
+    "tags": [
+      "api",
+      "realtime"
+    ]
+  },
+  {
+    "term": "Token Storage",
+    "kategorie": "Security / Web",
+    "definition_kurz": "Strategie, wo Tokens gespeichert werden.",
+    "preferred_tts": "„Token Storage“",
+    "stt_fehlhoerer": [
+      "Tocken Storage"
+    ],
+    "tags": [
+      "browser",
+      "security"
+    ]
+  },
+  {
+    "term": "XSS",
+    "kategorie": "Security",
+    "definition_kurz": "Cross-Site Scripting.",
+    "preferred_tts": "„X-S-S“",
+    "stt_fehlhoerer": [
+      "XS",
+      "Access"
+    ],
+    "tags": [
+      "auth",
+      "security"
+    ]
+  },
+  {
+    "term": "CSP",
+    "kategorie": "Security",
+    "definition_kurz": "Content Security Policy, reduziert Script Missbrauch.",
+    "preferred_tts": "„C-S-P“",
+    "stt_fehlhoerer": [
+      "CSP als „KSP“"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "PKCE",
+    "kategorie": "Security / OAuth",
+    "definition_kurz": "Schutz fuer OAuth Authorization Code Flow in Public Clients.",
+    "preferred_tts": "„P-K-C-E“",
+    "stt_fehlhoerer": [
+      "PC",
+      "PTC",
+      "Pikse"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "Authorization Code Flow",
+    "kategorie": "OAuth",
+    "definition_kurz": "Login Flow mit Code, der gegen Tokens getauscht wird.",
+    "preferred_tts": "„Authorization Code Flow“",
+    "stt_fehlhoerer": [
+      "Authorisation",
+      "Code Floor"
+    ],
+    "tags": [
+      "oauth",
+      "security"
+    ]
+  },
+  {
+    "term": "Redirect URI",
+    "kategorie": "OAuth / Web",
+    "definition_kurz": "Ruecksprung-URL nach Login.",
+    "preferred_tts": "„Redirect U-R-I“",
+    "stt_fehlhoerer": [
+      "Redirect Uli",
+      "Redirect URL"
+    ],
+    "tags": [
+      "oauth"
+    ]
+  },
+  {
+    "term": "Callback URL",
+    "kategorie": "OAuth / Web",
+    "definition_kurz": "Synonym zu Redirect URI, je nach Tool.",
+    "preferred_tts": "„Callback U-R-L“",
+    "stt_fehlhoerer": [
+      "Call back",
+      "Callback Ju-erl"
+    ],
+    "synonyme": [
+      "Redirect URI"
+    ],
+    "tags": [
+      "oauth",
+      "web"
+    ]
+  },
+  {
+    "term": "Token Expiry",
+    "kategorie": "Security",
+    "definition_kurz": "Ablaufzeit eines Tokens.",
+    "preferred_tts": "„Token Expiry“",
+    "stt_fehlhoerer": [
+      "Token Expiery",
+      "Token expiry"
+    ],
+    "tags": [
+      "oauth"
+    ]
+  },
+  {
+    "term": "Clock Skew",
+    "kategorie": "Security / Debug",
+    "definition_kurz": "Zeitabweichung zwischen Systemen, bricht Token Validierung.",
+    "preferred_tts": "„Clock Skew“",
+    "stt_fehlhoerer": [
+      "Clocks Q",
+      "Klog Skju"
+    ],
+    "tags": [
+      "auth"
+    ]
+  }
+]

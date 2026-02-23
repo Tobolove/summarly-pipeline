@@ -1,0 +1,785 @@
+[
+  {
+    "term": "Soll „HIGH-LEIT“ als „High Leit“ gesprochen werden, oder sagt ihr intern „High Light“ (wie das englische Wort)?"
+  },
+  {
+    "term": "„Die Smart Grid Operation Platform heisst bei uns SGOP.“ (vivavis)"
+  },
+  {
+    "term": "„SGOP schliesst den Regelkreis bis zur netzdienlichen Steuerung.“ (vivavis)"
+  },
+  {
+    "term": "„LightControl ist der kompakte Einstieg.“ (sgop.global)"
+  },
+  {
+    "term": "„LightControl zielt auf regulatorische Anforderungen.“ (sgop.global)"
+  },
+  {
+    "term": "„LightDisplay ist ein Angebot im Einstiegspaket.“ (sgop.global)"
+  },
+  {
+    "term": "„LightDisplay ist fuer schnelle Transparenz gedacht.“ (sgop.global)"
+  },
+  {
+    "term": "„SmartDisplay zeigt Netzlasten in Echtzeit.“ (sgop.global)"
+  },
+  {
+    "term": "„SmartDisplay nutzt Heatmaps auf dem digitalen Zwilling.“ (sgop.global)"
+  },
+  {
+    "term": "„Heatmaps zeigen Hotspots im Niederspannungsnetz.“ (sgop.global)"
+  },
+  {
+    "term": "„Heatmaps sind Teil von SmartDisplay.“ (sgop.global)"
+  },
+  {
+    "term": "„Netzengpaesse werden in SmartDisplay sichtbar.“ (sgop.global)"
+  },
+  {
+    "term": "„Netzengpaesse entstehen schneller durch neue Flexibilitaeten.“ (vivavis)"
+  },
+  {
+    "term": "„Lastabwurf ist ein regulatorischer Use Case.“ (sgop.global)"
+  },
+  {
+    "term": "„Lastabwurf kann bei Engpaessen notwendig sein.“ (sgop.global)"
+  },
+  {
+    "term": "„Einspeiseregelung ist Teil regulatorischer Anforderungen.“ (sgop.global)"
+  },
+  {
+    "term": "„Einspeiseregelung haengt oft an PV-Spitzen.“ (vivavis)"
+  },
+  {
+    "term": "„Der digitale Zwilling bildet das LV-Netz ab.“ (vivavis)"
+  },
+  {
+    "term": "„Heatmaps liegen auf dem digitalen Zwilling.“ (sgop.global)"
+  },
+  {
+    "term": "„Einsaetze des Bereitschaftsdienstes werden sofort dokumentiert.“ (sgop.global)"
+  },
+  {
+    "term": "„So faellt Zettelwirtschaft weg.“ (sgop.global)"
+  },
+  {
+    "term": "„Zettelwirtschaft macht Prozesse langsam.“ (sgop.global)"
+  },
+  {
+    "term": "„SGOP reduziert Zettelwirtschaft durch direkte Dokumentation.“ (sgop.global)"
+  },
+  {
+    "term": "„VIVAVIS Dashboard ist als Loesung im Menu gelistet.“ (vivavis)"
+  },
+  {
+    "term": "„Dashboards helfen fuer schnelle Lagebilder.“ (vivavis)"
+  },
+  {
+    "term": "„IDSpecto.DAYOS ist im Loesungsportfolio gelistet.“ (vivavis)"
+  },
+  {
+    "term": "„DAYOS klingt wie ein Eigenname, wir standardisieren die Aussprache.“ (vivavis)"
+  },
+  {
+    "term": "„METER&CONTROL ist als smarte Zaehler-Loesung gelistet.“ (vivavis)"
+  },
+  {
+    "term": "„Smarte Zaehler sind Basis fuer Datenqualitaet.“ (vivavis)"
+  },
+  {
+    "term": "„ACOS 7-Serie ist im Portfolio als Fernwirktechnik gelistet.“ (vivavis)"
+  },
+  {
+    "term": "„Fernwirktechnik ist ein Datenkanal ins Leitsystem.“ (vivavis)"
+  },
+  {
+    "term": "„ACOS 750 SAS steht fuer Stationsautomatisierung.“ (vivavis)"
+  },
+  {
+    "term": "„SAS wird buchstabiert, damit STT nicht kippt.“ (vivavis)"
+  },
+  {
+    "term": "„ACOS 300 ist als Schutztechnik gelistet.“ (vivavis)"
+  },
+  {
+    "term": "„Schutztechnik ist nah an kritischer Infrastruktur.“ (vivavis)"
+  },
+  {
+    "term": "„Operational Technology ist ein eigener Loesungsbereich.“ (vivavis)"
+  },
+  {
+    "term": "„OT-Sicherheit steht im Vordergrund.“ (vivavis)"
+  },
+  {
+    "term": "„OT-Sicherheit ist ein expliziter Fokusbereich.“ (vivavis)"
+  },
+  {
+    "term": "„OT-Sicherheit ist entscheidend fuer unterbruchsfreien Betrieb.“ (vivavis)"
+  },
+  {
+    "term": "„Das Security Bulletin ist als Service gelistet.“ (vivavis)"
+  },
+  {
+    "term": "„Bulletins sind gut fuer regelmaessige Kundenkommunikation.“ (vivavis)"
+  },
+  {
+    "term": "„Smart Grid Ready Schranksysteme sind im Portfolio gelistet.“ (vivavis)"
+  },
+  {
+    "term": "„Das ist eher Hardware-Nutzen als Software-Nutzen.“ (vivavis)"
+  },
+  {
+    "term": "„VIVAVIS Talks sind Webinare zur SGOP.“ (vivavis)"
+  },
+  {
+    "term": "„Dort zeigen wir neue Anwendungsmöglichkeiten.“ (vivavis)"
+  },
+  {
+    "term": "„Der Grid Transformation Day ist am 12. Maerz 2026.“ (vivavis)"
+  },
+  {
+    "term": "„Ort ist Baden-Daettwil.“ (vivavis)"
+  },
+  {
+    "term": "„Wir treffen uns in Baden-Daettwil.“ (vivavis)"
+  },
+  {
+    "term": "„Das ist relevant fuer Einladungen und Anfahrtsinfos.“ (vivavis)"
+  },
+  {
+    "term": "„CTA fuehrt oft zum Kontaktformular.“ (vivavis)"
+  },
+  {
+    "term": "„Kontaktformular ist der Conversion-Endpunkt.“ (vivavis)"
+  },
+  {
+    "term": "„Das Hinweisgebersystem ist im Footer verlinkt.“ (vivavis)"
+  },
+  {
+    "term": "„Das ist Compliance-Lingo, nicht Produkt-Lingo.“ (vivavis)"
+  },
+  {
+    "term": "„IoT-Themen sind zentral fuer Netzinfrastruktur.“ (vivavis)"
+  },
+  {
+    "term": "„Viele Komponenten kommunizieren miteinander.“ (vivavis)"
+  },
+  {
+    "term": "„IoT wird als I-O-T buchstabiert.“ (vivavis)"
+  },
+  {
+    "term": "„IoT steht fuer vernetzte Komponenten.“ (vivavis)"
+  },
+  {
+    "term": "„Versorgungssicherheit ist ein Kernmotiv auf der CH-Seite.“ (vivavis)"
+  },
+  {
+    "term": "„Digitalisierung gilt als Schluessel dafuer.“ (vivavis)"
+  },
+  {
+    "term": "„Wir betreiben Services auf Kubernetes.“"
+  },
+  {
+    "term": "„Deployments laufen ueber Kubernetes Manifeste.“"
+  },
+  {
+    "term": "„K8s ist schneller gesagt als Kubernetes.“"
+  },
+  {
+    "term": "„Im Wiki mappen wir K8s auf Kubernetes.“"
+  },
+  {
+    "term": "„Das Kubernetes Cluster ist in Azure gehostet.“"
+  },
+  {
+    "term": "„Wir trennen Dev, Test, Prod Cluster.“"
+  },
+  {
+    "term": "„Die Control Plane darf nicht ueberlasten.“"
+  },
+  {
+    "term": "„Updates der Control Plane sind heikel.“"
+  },
+  {
+    "term": "„Pods laufen auf Nodes.“"
+  },
+  {
+    "term": "„Wir skalieren ueber Node Pools.“"
+  },
+  {
+    "term": "„Ein Pod enthaelt ein oder mehrere Container.“"
+  },
+  {
+    "term": "„Pods sind kurzlebig.“"
+  },
+  {
+    "term": "„Deployments steuern Rolling Updates.“"
+  },
+  {
+    "term": "„Wir versionieren Deployments in Git.“"
+  },
+  {
+    "term": "„Datenbanken laufen oft als StatefulSet.“"
+  },
+  {
+    "term": "„Storage ist hier kritisch.“"
+  },
+  {
+    "term": "„Ingress regelt den externen Traffic.“"
+  },
+  {
+    "term": "„TLS Termination passiert oft am Ingress.“"
+  },
+  {
+    "term": "„Der Ingress Controller ist Teil der Plattform.“"
+  },
+  {
+    "term": "„Er braucht klare Security Defaults.“"
+  },
+  {
+    "term": "„Services entkoppeln Pods von Clients.“"
+  },
+  {
+    "term": "„Wir nutzen ClusterIP und LoadBalancer.“"
+  },
+  {
+    "term": "„Jede Umgebung hat eigene Namespaces.“"
+  },
+  {
+    "term": "„RBAC gilt pro Namespace.“"
+  },
+  {
+    "term": "„RBAC steuert Zugriffe im Cluster.“"
+  },
+  {
+    "term": "„Least Privilege ist das Ziel.“"
+  },
+  {
+    "term": "„Pods nutzen Service Accounts fuer API Zugriff.“"
+  },
+  {
+    "term": "„Tokens muessen rotiert werden.“"
+  },
+  {
+    "term": "„Secrets gehoeren nicht ins Git Repo.“"
+  },
+  {
+    "term": "„Secrets werden ueber Vault oder Key Vault gemanagt.“"
+  },
+  {
+    "term": "„ConfigMaps enthalten Feature Flags und URLs.“"
+  },
+  {
+    "term": "„Aenderungen muessen Deployment Rollout triggern.“"
+  },
+  {
+    "term": "„Wir deployen mit Helm Charts.“"
+  },
+  {
+    "term": "„Values unterscheiden Dev und Prod.“"
+  },
+  {
+    "term": "„GitOps macht Changes nachvollziehbar.“"
+  },
+  {
+    "term": "„Rollbacks sind einfacher.“"
+  },
+  {
+    "term": "„Wir hosten Teile in Azure.“"
+  },
+  {
+    "term": "„Security und Compliance laufen ueber Azure Dienste.“"
+  },
+  {
+    "term": "„AKS betreibt unser Kubernetes Cluster.“"
+  },
+  {
+    "term": "„Node Pools werden in AKS gemanagt.“"
+  },
+  {
+    "term": "„Azure WAF blockt typische Web-Angriffe.“"
+  },
+  {
+    "term": "„Wir setzen WAF Policies vor Ingress.“"
+  },
+  {
+    "term": "„WAF schuetzt HTTP Endpoints.“"
+  },
+  {
+    "term": "„WAF Regeln sind Teil vom Security Baseline.“"
+  },
+  {
+    "term": "„Application Gateway kann WAF enthalten.“"
+  },
+  {
+    "term": "„Es terminates TLS am Edge.“"
+  },
+  {
+    "term": "„Front Door ist fuer globale Apps interessant.“"
+  },
+  {
+    "term": "„WAF Policies koennen dort greifen.“"
+  },
+  {
+    "term": "„DDoS Protection schuetzt die Verfuegbarkeit.“"
+  },
+  {
+    "term": "„Das ist wichtig fuer kritische Infrastruktur.“"
+  },
+  {
+    "term": "„Mit Polling holen wir Statusupdates periodisch ab.“"
+  },
+  {
+    "term": "„Polling ist simpel, aber erzeugt Last.“"
+  },
+  {
+    "term": "„Long Polling reduziert Requests, bleibt aber Hacky.“"
+  },
+  {
+    "term": "„Timeouts muessen sauber gesetzt sein.“"
+  },
+  {
+    "term": "„Ohne Token gibt es keinen API Zugriff.“"
+  },
+  {
+    "term": "„Tokens muessen rotiert und erneuert werden.“"
+  },
+  {
+    "term": "„Access Tokens sind kurzlebig.“"
+  },
+  {
+    "term": "„Der Client sendet das Access Token im Authorization Header.“"
+  },
+  {
+    "term": "„Refresh Tokens sind hochsensibel.“"
+  },
+  {
+    "term": "„Sie gehoeren nur in sichere Speicherung.“"
+  },
+  {
+    "term": "„JWT enthaelt Claims und Ablaufzeit.“"
+  },
+  {
+    "term": "„JWT Signatur validiert Authentizitaet.“"
+  },
+  {
+    "term": "„Authorization: Bearer ist Standard.“"
+  },
+  {
+    "term": "„Bearer Tokens sollen nur ueber TLS gesendet werden.“"
+  },
+  {
+    "term": "„OAuth trennt Login und API Zugriff.“"
+  },
+  {
+    "term": "„Scopes definieren Berechtigungen.“"
+  },
+  {
+    "term": "„OIDC liefert ID Token und User Claims.“"
+  },
+  {
+    "term": "„OIDC ist Standard bei modernen Logins.“"
+  },
+  {
+    "term": "„ID Token ist fuer den Client, nicht fuer APIs.“"
+  },
+  {
+    "term": "„APIs sollen Access Tokens validieren.“"
+  },
+  {
+    "term": "„Scopes definieren, was der Client darf.“"
+  },
+  {
+    "term": "„Scopes werden im Token als Claims abgebildet.“"
+  },
+  {
+    "term": "„Claims steuern Rollen und Rechte.“"
+  },
+  {
+    "term": "„Wir pruefen exp und aud Claims.“"
+  },
+  {
+    "term": "„Session Auth ist stateful.“"
+  },
+  {
+    "term": "„Tokens sind meistens stateless.“"
+  },
+  {
+    "term": "„Cookies koennen Sessions tragen.“"
+  },
+  {
+    "term": "„HttpOnly Cookies schuetzen vor XSS Zugriff.“"
+  },
+  {
+    "term": "„HttpOnly Cookies sind sicherer.“"
+  },
+  {
+    "term": "„So reduziert man Token Diebstahl via XSS.“"
+  },
+  {
+    "term": "„SameSite Strict ist am sichersten.“"
+  },
+  {
+    "term": "„SameSite Lax ist oft Default.“"
+  },
+  {
+    "term": "„CSRF betrifft meist Cookie-basierte Sessions.“"
+  },
+  {
+    "term": "„SameSite und CSRF Tokens helfen.“"
+  },
+  {
+    "term": "„CORS Fehler sind haeufig im Dev Setup.“"
+  },
+  {
+    "term": "„Preflight Requests kommen mit OPTIONS.“"
+  },
+  {
+    "term": "„Preflight passiert bei nicht-simple Requests.“"
+  },
+  {
+    "term": "„Header und Methoden muessen erlaubt sein.“"
+  },
+  {
+    "term": "„Webhooks sind Push statt Polling.“"
+  },
+  {
+    "term": "„Signaturen sichern Webhooks ab.“"
+  },
+  {
+    "term": "„Webhooks brauchen Idempotenz wegen Retries.“"
+  },
+  {
+    "term": "„POST kann idempotent gemacht werden mit Idempotency Keys.“"
+  },
+  {
+    "term": "„SSE ist gut fuer Streaming Antworten.“"
+  },
+  {
+    "term": "„Es ist einfacher als WebSockets.“"
+  },
+  {
+    "term": "„WebSockets eignen sich fuer Chat und Live Updates.“"
+  },
+  {
+    "term": "„State und Reconnect Logik sind wichtig.“"
+  },
+  {
+    "term": "„Unsere Chat UI nutzt Streaming Responses.“"
+  },
+  {
+    "term": "„Timeouts und Buffering sind typische Probleme.“"
+  },
+  {
+    "term": "„Rate Limits schuetzen vor Abuse.“"
+  },
+  {
+    "term": "„WAF kann Rate Limits enforce-en.“"
+  },
+  {
+    "term": "„Unser Backend bietet eine REST API.“"
+  },
+  {
+    "term": "„Endpoints liefern JSON.“"
+  },
+  {
+    "term": "„Der Endpoint heisst slash flowers.“"
+  },
+  {
+    "term": "„Der Endpoint braucht Auth.“"
+  },
+  {
+    "term": "„Die Flowers Route zeigt die Datenbank.“"
+  },
+  {
+    "term": "„Routing ist aktuell noch single page.“"
+  },
+  {
+    "term": "„Skip und Limit sind Query Parameter.“"
+  },
+  {
+    "term": "„Search ist auch ein Query Parameter.“"
+  },
+  {
+    "term": "„Pagination macht Listen performant.“"
+  },
+  {
+    "term": "„Backend liefert skip und limit.“"
+  },
+  {
+    "term": "„Infinite Scroll ersetzt Seitenzahlen.“"
+  },
+  {
+    "term": "„Es braucht Load States.“"
+  },
+  {
+    "term": "„Search Input bekommt Debounce.“"
+  },
+  {
+    "term": "„So reduzieren wir API Calls.“"
+  },
+  {
+    "term": "„Scroll Events werden gethrottled.“"
+  },
+  {
+    "term": "„Das verhindert CPU Peaks.“"
+  },
+  {
+    "term": "„Caching reduziert Latenz.“"
+  },
+  {
+    "term": "„Browser Cache und CDN Cache sind verschieden.“"
+  },
+  {
+    "term": "„Assets liegen auf dem CDN.“"
+  },
+  {
+    "term": "„CDN reduziert Ladezeiten global.“"
+  },
+  {
+    "term": "„Der Build laeuft im CI Pipeline Schritt.“"
+  },
+  {
+    "term": "„Build Artefakte gehen ins Registry.“"
+  },
+  {
+    "term": "„Das Bundle ist zu gross.“"
+  },
+  {
+    "term": "„Wir splitten den Code.“"
+  },
+  {
+    "term": "„Code Splitting senkt Initial Load.“"
+  },
+  {
+    "term": "„Routes werden lazy geladen.“"
+  },
+  {
+    "term": "„Tree Shaking reduziert Bundle Size.“"
+  },
+  {
+    "term": "„ESM Imports sind wichtig dafuer.“"
+  },
+  {
+    "term": "„URLs liegen in Environment Variables.“"
+  },
+  {
+    "term": "„Secrets gehoeren nicht in Env Vars im Klartext.“"
+  },
+  {
+    "term": "„Die .env Datei kommt nicht ins Repo.“"
+  },
+  {
+    "term": "„Sie ist nur fuer lokale Entwicklung.“"
+  },
+  {
+    "term": "„Das Frontend ist Angular.“"
+  },
+  {
+    "term": "„Das Frontend streamt Antworten.“"
+  },
+  {
+    "term": "„Das Backend ist Flask REST API.“"
+  },
+  {
+    "term": "„Das Backend validiert Tokens.“"
+  },
+  {
+    "term": "„Auth laeuft oft in Middleware.“"
+  },
+  {
+    "term": "„Logging und Correlation IDs auch.“"
+  },
+  {
+    "term": "„Error Handling muss Nutzerfreundlich sein.“"
+  },
+  {
+    "term": "„Im Backend geben wir klare Statuscodes.“"
+  },
+  {
+    "term": "„401 heisst nicht autorisiert.“"
+  },
+  {
+    "term": "„403 heisst verboten.“"
+  },
+  {
+    "term": "„Local Storage ist leicht, aber riskant fuer Tokens.“"
+  },
+  {
+    "term": "„XSS kann Local Storage auslesen.“"
+  },
+  {
+    "term": "„Session Storage lebt nur pro Tab.“"
+  },
+  {
+    "term": "„Ist besser als Local Storage fuer manche Daten.“"
+  },
+  {
+    "term": "„Token Storage entscheidet ueber XSS Risiko.“"
+  },
+  {
+    "term": "„HttpOnly Cookies sind oft die sicherste Option.“"
+  },
+  {
+    "term": "„XSS kann Tokens stehlen.“"
+  },
+  {
+    "term": "„XSS kommt oft durch unsicheres Rendering.“"
+  },
+  {
+    "term": "„CSP blockt Inline Scripts wenn korrekt gesetzt.“"
+  },
+  {
+    "term": "„CSP braucht saubere Allowed Sources.“"
+  },
+  {
+    "term": "„PKCE ist Pflicht fuer SPAs im OAuth Flow.“"
+  },
+  {
+    "term": "„Code Verifier und Code Challenge muessen stimmen.“"
+  },
+  {
+    "term": "„Wir nutzen Authorization Code Flow mit PKCE.“"
+  },
+  {
+    "term": "„Redirect URI muss exakt matchen.“"
+  },
+  {
+    "term": "„Redirect URI muss whitelisted sein.“"
+  },
+  {
+    "term": "„Falsche Redirect URI fuehrt zu Login Fehlern.“"
+  },
+  {
+    "term": "„Callback URL ist oft gleichbedeutend mit Redirect URI.“"
+  },
+  {
+    "term": "„Wir definieren Canonical auf Redirect URI.“"
+  },
+  {
+    "term": "„Token Expiry muss der Client beachten.“"
+  },
+  {
+    "term": "„Refresh erfolgt kurz vor Ablauf.“"
+  },
+  {
+    "term": "„Clock Skew kann Tokens ungueltig machen.“"
+  },
+  {
+    "term": "„NTP Synchronisierung ist wichtig.“"
+  },
+  {
+    "term": "„WAF sitzt oft vor dem Reverse Proxy.“"
+  },
+  {
+    "term": "„Proxy terminiert TLS und routed intern.“"
+  },
+  {
+    "term": "„X-Forwarded-For zeigt die Client IP.“"
+  },
+  {
+    "term": "„X-Forwarded-Proto zeigt HTTP oder HTTPS.“"
+  },
+  {
+    "term": "„Caching Header steuern Browser Cache.“"
+  },
+  {
+    "term": "„ETags helfen bei Conditional Requests.“"
+  },
+  {
+    "term": "„ETag reduziert Datenvolumen.“"
+  },
+  {
+    "term": "„Client sendet If-None-Match.“"
+  },
+  {
+    "term": "„304 spart Bandbreite.“"
+  },
+  {
+    "term": "„Kommt zusammen mit ETag oder Last-Modified.“"
+  },
+  {
+    "term": "„API Gateway zentralisiert Policies.“"
+  },
+  {
+    "term": "„WAF und Gateway sind nicht das Gleiche.“"
+  },
+  {
+    "term": "„Feature Flags erlauben sichere Rollouts.“"
+  },
+  {
+    "term": "„Wir testen im Prod mit kleinen Gruppen.“"
+  },
+  {
+    "term": "„Blue Green reduziert Risiko bei Releases.“"
+  },
+  {
+    "term": "„Traffic switch passiert am Gateway oder Ingress.“"
+  },
+  {
+    "term": "„Canary Release minimiert Blast Radius.“"
+  },
+  {
+    "term": "„Metrics entscheiden ueber Ramp Up.“"
+  },
+  {
+    "term": "„Ohne Observability kein stabiler Betrieb.“"
+  },
+  {
+    "term": "„Wir brauchen Logs, Metrics und Traces.“"
+  },
+  {
+    "term": "„Schick das durch Summarly und gib mir eine Executive Summary.“"
+  },
+  {
+    "term": "„Summarly soll die Kernaussagen und offene Fragen markieren.“"
+  },
+  {
+    "term": "„Tenderly zieht die Anforderungen aus dem PDF und strukturiert sie.“"
+  },
+  {
+    "term": "„Mit Tenderly vergleichen wir Kriterien und Lieferumfang.“"
+  },
+  {
+    "term": "„Lass den Pull Request Reviewer drüber laufen, bevor wir mergen.“"
+  },
+  {
+    "term": "„Der Pull Request Reviewer soll Security Findings highlighten.“"
+  },
+  {
+    "term": "„Im Agent Builder definieren wir Tools und Policies.“"
+  },
+  {
+    "term": "„Der Agent Builder setzt Standardprompts und Guardrails.“"
+  },
+  {
+    "term": "„Im Agentic Builder bauen wir Multi-Agent Flows.“"
+  },
+  {
+    "term": "„Der Agentic Builder steuert Tool-Auswahl und Reihenfolge.“"
+  },
+  {
+    "term": "„DocLens zieht Requirements aus dem Dokument.“"
+  },
+  {
+    "term": "„DocLens erkennt Tabellen, Kapitel und Schlüsselbegriffe.“"
+  },
+  {
+    "term": "„DocLens speist die Daten in Tenderly oder Summarly.“",
+    "do_not_use": "„DocLense“ oder „Doc Lines“ als Schreibweise.",
+    "tags": [
+      "internal",
+      "docs",
+      "extraction"
+    ]
+  },
+  {
+    "term": "Ist die Schreibweise fix Summarly (mit a) und gesprochen Summerly (mit e)."
+  },
+  {
+    "term": "Sollen wir „Pull Request Reviewer“ immer als voller Name führen, oder ist „PR Reviewer“ bei euch Canonical."
+  },
+  {
+    "term": "Gibt es eine klare Abgrenzung zwischen Agent Builder und Agentic Builder, die ich als Ein-Satz-Definition exakt übernehmen soll (z. B. „single agent“ vs „multi agent orchestration“)."
+  }
+]

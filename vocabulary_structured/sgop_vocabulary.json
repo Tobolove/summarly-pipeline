@@ -1,0 +1,255 @@
+[
+  {
+    "term": "SGOP",
+    "term_canonical": "SGOP",
+    "kategorie": "Produkt / Plattform",
+    "definition_kurz": "Smart Grid Operation Platform von VIVAVIS.",
+    "definition_lang": "Plattform fuer Transparenz, Analyse und Steuerung im Verteilnetz.",
+    "preferred_tts": "„S-G-O-P“",
+    "tts_varianten": [
+      "Es-Geh-Oh-Peh“, „S G O P“ (mit kurzen Pausen)"
+    ],
+    "stt_varianten": [
+      "SGOP",
+      "S-G-O-P",
+      "S G O P",
+      "s g o p"
+    ],
+    "stt_fehlhoerer": [
+      "SGO",
+      "SG-OP",
+      "ESGOP",
+      "Eskope“, „Sgop“"
+    ],
+    "synonyme": [
+      "Smart Grid Operation Platform"
+    ],
+    "do_not_use": "„Sgop“ als Wort, wenn es buchstabiert sein soll.",
+    "tags": [
+      "plattform",
+      "grid",
+      "brand"
+    ]
+  },
+  {
+    "term": "VIVAVIS",
+    "kategorie": "Firma / Brand",
+    "definition_kurz": "Anbieter fuer digitale Loesungen im Energiebereich.",
+    "preferred_tts": "„Vi-va-vis“ (3 Silben)",
+    "tts_varianten": [
+      "Viva-vis“ (2 Silben, toleriert)"
+    ],
+    "stt_varianten": [
+      "VIVAVIS",
+      "Vivavis",
+      "viva vis"
+    ],
+    "stt_fehlhoerer": [
+      "Vivavisz",
+      "Vivalis",
+      "Vivas"
+    ],
+    "do_not_use": "„Viva-Vis“ mit harter Trennung, wenn es unnatuerlich klingt.",
+    "tags": [
+      "brand"
+    ]
+  },
+  {
+    "term": "SGOP World",
+    "kategorie": "Produkt / Portal",
+    "definition_kurz": "Wissens- und Interaktionsbereich rund um SGOP.",
+    "preferred_tts": "„S-G-O-P World“ (World englisch, aber weich deutsch)",
+    "tts_varianten": [
+      "S-G-O-P Wortld“ (deutsch angenaehert), „S-G-O-P Welt“ (nur wenn ihr das so sagt)"
+    ],
+    "stt_varianten": [
+      "SGOP World",
+      "S-G-O-P World",
+      "SGOPworld"
+    ],
+    "stt_fehlhoerer": [
+      "SGOP Wald",
+      "SGOP Wort",
+      "SGOP Volt"
+    ],
+    "tags": [
+      "portal",
+      "knowledge"
+    ]
+  },
+  {
+    "term": "Grid Transformation Assessment",
+    "kategorie": "Produkt / Angebot",
+    "definition_kurz": "Standortbestimmung fuer Netzbetreiber zur Digitalisierung.",
+    "preferred_tts": "„Grid Transformation Assessment“ (englische Woerter, deutsch gesprochen)",
+    "tts_varianten": [
+      "Grid-Transformation-Assess-ment“ (klar getrennt)"
+    ],
+    "stt_varianten": [
+      "Grid Transformation Assessment",
+      "Transformation Assessment"
+    ],
+    "stt_fehlhoerer": [
+      "Great Transformation",
+      "Grid Transformations",
+      "Assessment"
+    ],
+    "tags": [
+      "angebot",
+      "strategie"
+    ]
+  },
+  {
+    "term": "Usability Test",
+    "kategorie": "Produkt / Research",
+    "definition_kurz": "Test zur Bewertung von Bedienbarkeit und Verstaendnis.",
+    "preferred_tts": "„Usability Test“",
+    "stt_fehlhoerer": [
+      "You-sability",
+      "Use ability"
+    ],
+    "tags": [
+      "ux",
+      "research"
+    ]
+  },
+  {
+    "term": "SmartBase",
+    "kategorie": "SGOP Modul",
+    "definition_kurz": "Fundament der SGOP, baut den digitalen Zwilling des Niederspannungsnetzes auf. (vivavis)",
+    "preferred_tts": "„Smart Base“",
+    "stt_varianten": [
+      "SmartBase",
+      "Smart Base"
+    ],
+    "stt_fehlhoerer": [
+      "Smart Bass",
+      "Smart Best"
+    ],
+    "tags": [
+      "module",
+      "digitalerZwilling"
+    ]
+  },
+  {
+    "term": "SmartDisplay",
+    "kategorie": "SGOP Modul",
+    "definition_kurz": "Datenerfassung und Visualisierung, Dashboards und Uebersicht. (sgop.global)",
+    "preferred_tts": "„Smart Display“",
+    "stt_fehlhoerer": [
+      "Smart Displey",
+      "SmartPlay"
+    ],
+    "tags": [
+      "visualisierung",
+      "dashboard"
+    ]
+  },
+  {
+    "term": "SmartControl",
+    "kategorie": "SGOP Modul",
+    "definition_kurz": "Netzsteuerung, inkl. Engpasserkennung und Lastfluss-basierter Entscheidungen. (vivavis)",
+    "preferred_tts": "„Smart Control“",
+    "stt_fehlhoerer": [
+      "Smart Kontrol",
+      "Smart Call"
+    ],
+    "tags": [
+      "steuerung",
+      "engpass"
+    ]
+  },
+  {
+    "term": "SmartPreview",
+    "kategorie": "SGOP Modul",
+    "definition_kurz": "Vorschau-Modul im SGOP Modulbaukasten. (vivavis)",
+    "preferred_tts": "„Smart Preview“",
+    "stt_fehlhoerer": [
+      "Smart Privju",
+      "Smart Review"
+    ],
+    "tags": [
+      "module"
+    ]
+  },
+  {
+    "term": "HIGH-LEIT",
+    "kategorie": "Produkt / Leitsystem",
+    "definition_kurz": "Netzleitsystem, in das SGOP integrierbar ist oder als eigenstaendiges System genutzt wird. (vivavis)",
+    "preferred_tts": "„High Leit“",
+    "stt_varianten": [
+      "HIGH-LEIT",
+      "High-Leit",
+      "High Leit"
+    ],
+    "stt_fehlhoerer": [
+      "Highlight",
+      "High Light"
+    ],
+    "tags": [
+      "leitsystem"
+    ]
+  },
+  {
+    "term": "SGOP.Light",
+    "kategorie": "Produkt / Einstieg",
+    "definition_kurz": "Einstieg in moderne Netzfuehrung mit Echtzeitmessung, ohne digitalen Zwilling und ohne Lastflussrechnung. (vivavis)",
+    "preferred_tts": "„S-G-O-P Light“",
+    "tts_varianten": [
+      "S-G-O-P Punkt Light“, „S-G-O-P Leicht“ (nur wenn ihr das wollt)"
+    ],
+    "stt_fehlhoerer": [
+      "SGOP Light als „S-G-O-P Leit“, Spotlight"
+    ],
+    "tags": [
+      "product",
+      "entry"
+    ]
+  },
+  {
+    "term": "Smart Grid Operation Platform",
+    "kategorie": "Produkt / Plattform",
+    "definition_kurz": "Vollplattform fuer intelligentes Niederspannungsnetz. (vivavis)",
+    "preferred_tts": "„Smart Grid Operation Platform“ (deutsch gesprochen)",
+    "stt_varianten": [
+      "Smart Grid Operation Platform",
+      "SGOP"
+    ],
+    "stt_fehlhoerer": [
+      "Smart Great",
+      "Operation Plattform"
+    ]
+  },
+  {
+    "term": "LightControl",
+    "kategorie": "Produkt / Einstieg",
+    "definition_kurz": "Kompakte Einstiegsloesung fuer regulatorische Anforderungen. (sgop.global)",
+    "preferred_tts": "„Light Control“",
+    "stt_varianten": [
+      "LightControl",
+      "Light Control"
+    ],
+    "stt_fehlhoerer": [
+      "Leit Control",
+      "Light Kontrol"
+    ],
+    "tags": [
+      "plattform",
+      "brand"
+    ]
+  },
+  {
+    "term": "LightDisplay",
+    "kategorie": "Produkt / Einstieg",
+    "definition_kurz": "Einstieg fuer Sichtbarkeit und Ueberwachung, Light-Variante. (sgop.global)",
+    "preferred_tts": "„Light Display“",
+    "stt_fehlhoerer": [
+      "Leit Display",
+      "Light Displey"
+    ],
+    "tags": [
+      "entry",
+      "regulierung"
+    ]
+  }
+]

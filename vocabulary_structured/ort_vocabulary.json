@@ -1,0 +1,14 @@
+[
+  {
+    "term": "Baden-Daettwil",
+    "kategorie": "Ort",
+    "definition_kurz": "Standort fuer Event und VIVAVIS Schweiz Kontext. (vivavis)",
+    "preferred_tts": "„Baden Daettwil“",
+    "stt_fehlhoerer": [
+      "Dättwil als „Detwil“, „Daetwil“"
+    ],
+    "tags": [
+      "event"
+    ]
+  }
+]

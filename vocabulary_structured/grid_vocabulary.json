@@ -1,0 +1,480 @@
+[
+  {
+    "term": "DSO",
+    "kategorie": "Grid",
+    "definition_kurz": "Verteilnetzbetreiber.",
+    "preferred_tts": "„D-S-O“",
+    "tts_varianten": [
+      "De-Es-Oh“"
+    ],
+    "stt_varianten": [
+      "DSO",
+      "D-S-O",
+      "Verteilnetzbetreiber"
+    ],
+    "stt_fehlhoerer": [
+      "DSOO",
+      "DSOe",
+      "TSO"
+    ],
+    "tags": [
+      "grid",
+      "rolle"
+    ]
+  },
+  {
+    "term": "TSO",
+    "kategorie": "Grid",
+    "definition_kurz": "Uebertragungsnetzbetreiber.",
+    "preferred_tts": "„T-S-O“",
+    "stt_fehlhoerer": [
+      "DSO",
+      "TS0 (null)",
+      "TSOe"
+    ],
+    "tags": [
+      "grid",
+      "rolle"
+    ]
+  },
+  {
+    "term": "LV",
+    "kategorie": "Grid",
+    "definition_kurz": "Niederspannungsebene.",
+    "preferred_tts": "„L-V“",
+    "stt_varianten": [
+      "LV",
+      "L-V",
+      "Niederspannung"
+    ],
+    "stt_fehlhoerer": [
+      "Elf (11)",
+      "Elvi“, „Levi“"
+    ],
+    "synonyme": [
+      "Niederspannung"
+    ],
+    "do_not_use": "„elf“ als Zahl, wenn LV gemeint ist.",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "term": "MV",
+    "kategorie": "Grid",
+    "definition_kurz": "Mittelspannungsebene.",
+    "preferred_tts": "„M-V“",
+    "stt_fehlhoerer": [
+      "Emmy",
+      "MVV",
+      "NV"
+    ],
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "term": "Smart Meter Rollout",
+    "kategorie": "Grid / Regulierung",
+    "definition_kurz": "Einfuehrung intelligenter Zaehler.",
+    "preferred_tts": "„Smart Meter Rollout“",
+    "stt_fehlhoerer": [
+      "Smart Meter Roller",
+      "Smart Meeting"
+    ],
+    "tags": [
+      "regulierung",
+      "data"
+    ]
+  },
+  {
+    "term": "DER",
+    "kategorie": "Grid",
+    "definition_kurz": "Dezentrale Energieressourcen.",
+    "preferred_tts": "„D-E-R“",
+    "stt_fehlhoerer": [
+      "Der (Artikel)",
+      "Derr“, „DR“"
+    ],
+    "synonyme": [
+      "dezentrale Erzeuger",
+      "PV",
+      "Speicher",
+      "EV als flexible Last"
+    ],
+    "do_not_use": "„der“ ohne Kontext, wenn DER gemeint ist.",
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "term": "Grid Congestion",
+    "kategorie": "Grid",
+    "definition_kurz": "Netzengpaesse durch hohe Auslastung.",
+    "preferred_tts": "„Grid Congestion“ (deutsch gesprochen)",
+    "stt_fehlhoerer": [
+      "Great Congestion",
+      "Grid Connection"
+    ],
+    "synonyme": [
+      "Netzengpass",
+      "Ueberlast",
+      "Engpass"
+    ],
+    "tags": [
+      "grid",
+      "pain"
+    ]
+  },
+  {
+    "term": "Lastflussrechnung",
+    "kategorie": "Grid / Analytics",
+    "definition_kurz": "Berechnung von Lastfluesse im Netz, u. a. fuer Engpasserkennung in Echtzeit. (vivavis)",
+    "preferred_tts": "„Lastflussrechnung“",
+    "stt_fehlhoerer": [
+      "Last fluss Rechnung"
+    ],
+    "tags": [
+      "analytics",
+      "grid"
+    ]
+  },
+  {
+    "term": "Engpasserkennung",
+    "kategorie": "Grid / Steuerung",
+    "definition_kurz": "Identifikation von Netzengpaessen, automatisiert und datenbasiert. (vivavis)",
+    "preferred_tts": "„Engpasserkennung“",
+    "stt_fehlhoerer": [
+      "Engpass Erkennung"
+    ],
+    "tags": [
+      "grid",
+      "automation"
+    ]
+  },
+  {
+    "term": "Netzvertraeglichkeit",
+    "kategorie": "Grid / Prozess",
+    "definition_kurz": "Ob neue Lasten/Erzeuger ins Netz passen, ohne Grenzverletzung. (vivavis)",
+    "preferred_tts": "„Netzvertraeglichkeit“",
+    "stt_fehlhoerer": [
+      "Netz vertraeglichkeit"
+    ],
+    "tags": [
+      "grid",
+      "planung"
+    ]
+  },
+  {
+    "term": "Netzebene 6",
+    "kategorie": "Grid",
+    "definition_kurz": "Ebene, auf der bei SGOP.Light Echtzeitmessung an Transformatoren genutzt wird. (vivavis)",
+    "preferred_tts": "„Netzebene sechs“",
+    "stt_fehlhoerer": [
+      "Netzebene 6 als „Netz Ebene Sex“"
+    ],
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "term": "Trafostation",
+    "kategorie": "Grid",
+    "definition_kurz": "Station im Verteilnetz, relevant fuer lokales Lastmanagement. (vivavis)",
+    "preferred_tts": "„Trafostation“",
+    "stt_fehlhoerer": [
+      "Trafo Station"
+    ],
+    "tags": [
+      "grid"
+    ]
+  },
+  {
+    "term": "OCPP JSON Websocket",
+    "kategorie": "Protokoll / E-Mobility",
+    "definition_kurz": "Kommunikationsweg fuer Ladeinfrastruktur, z. B. ab OCPP 1.6 via JSON Websocket. (vivavis)",
+    "preferred_tts": "„O-C-P-P Jason Websocket“",
+    "stt_fehlhoerer": [
+      "OCP",
+      "Web Socket",
+      "Jasons"
+    ],
+    "tags": [
+      "protocol",
+      "emobility"
+    ]
+  },
+  {
+    "term": "Niederspannungsnetzfuehrung",
+    "kategorie": "Grid / Betrieb",
+    "definition_kurz": "Fuehrung und Monitoring des LV-Netzes, als durchgaengiger Digitalisierungsfokus beschrieben. (vivavis)",
+    "preferred_tts": "„Niederspannungsnetzfuehrung“",
+    "stt_fehlhoerer": [
+      "Niederspannung Netzfuehrung"
+    ],
+    "tags": [
+      "grid",
+      "operations"
+    ]
+  },
+  {
+    "term": "Netzengpass",
+    "kategorie": "Grid",
+    "definition_kurz": "Stelle im Netz mit kritischer Auslastung. (sgop.global)",
+    "preferred_tts": "„Netzengpass“",
+    "stt_fehlhoerer": [
+      "Netz Engpass",
+      "Netzenpass"
+    ],
+    "tags": [
+      "visual"
+    ]
+  },
+  {
+    "term": "Lastabwurf",
+    "kategorie": "Grid / Regulierung",
+    "definition_kurz": "Absenkung von Last zur Stabilisierung. (sgop.global)",
+    "preferred_tts": "„Lastabwurf“",
+    "stt_fehlhoerer": [
+      "Last Abwurf",
+      "Lastabwurfes"
+    ],
+    "tags": [
+      "grid",
+      "pain"
+    ]
+  },
+  {
+    "term": "Einspeiseregelung",
+    "kategorie": "Grid / Regulierung",
+    "definition_kurz": "Begrenzung oder Steuerung von Einspeisung. (sgop.global)",
+    "preferred_tts": "„Einspeiseregelung“",
+    "stt_fehlhoerer": [
+      "Einspeise Regelung",
+      "Einspeise Regelungen"
+    ],
+    "tags": [
+      "regulierung"
+    ]
+  },
+  {
+    "term": "Umspannwerk",
+    "kategorie": "Grid / Anlage",
+    "definition_kurz": "Anlage zur Spannungstransformation zwischen Netzebenen.",
+    "definition_lang": "Schaltanlage mit Transformatoren zur Umspannung zwischen verschiedenen Spannungsebenen.",
+    "preferred_tts": "Umspannwerk",
+    "stt_varianten": [
+      "Umspannwerk",
+      "UW",
+      "Trafostation"
+    ],
+    "stt_fehlhoerer": [
+      "Umspanwerk",
+      "Umspann Werk",
+      "Umspannwerg"
+    ],
+    "synonyme": [
+      "UW",
+      "Unterwerk"
+    ],
+    "tags": [
+      "grid",
+      "anlage"
+    ]
+  },
+  {
+    "term": "Ortsnetzstation",
+    "kategorie": "Grid / Anlage",
+    "definition_kurz": "Trafostation zur Versorgung eines Ortsnetzes.",
+    "definition_lang": "Transformatorstation die Mittelspannung auf Niederspannung transformiert.",
+    "preferred_tts": "Ortsnetzstation",
+    "stt_varianten": [
+      "Ortsnetzstation",
+      "ONS",
+      "Trafostation"
+    ],
+    "stt_fehlhoerer": [
+      "Ortsnezstation",
+      "Ortsnetstation",
+      "Ortsnetzstazion"
+    ],
+    "synonyme": [
+      "ONS",
+      "Trafostation",
+      "Kompaktstation"
+    ],
+    "tags": [
+      "grid",
+      "anlage"
+    ]
+  },
+  {
+    "term": "Schaltanlage",
+    "kategorie": "Grid / Anlage",
+    "definition_kurz": "Gesamtheit der Schaltgeraete in einer Station.",
+    "definition_lang": "Anlage mit Leistungsschaltern, Trennern und Messeinrichtungen zur Steuerung des Energieflusses.",
+    "preferred_tts": "Schaltanlage",
+    "stt_varianten": [
+      "Schaltanlage",
+      "Schalt Anlage"
+    ],
+    "stt_fehlhoerer": [
+      "Schaltanlange",
+      "Schald Anlage",
+      "Schaltanlagge"
+    ],
+    "tags": [
+      "grid",
+      "anlage"
+    ]
+  },
+  {
+    "term": "Leistungsschalter",
+    "kategorie": "Grid / Betriebsmittel",
+    "definition_kurz": "Schalter zum Ein- und Ausschalten unter Last.",
+    "definition_lang": "Schaltgeraet das Stroeme unter Last schalten und Kurzschlussstroeme unterbrechen kann.",
+    "preferred_tts": "Leistungsschalter",
+    "stt_varianten": [
+      "Leistungsschalter",
+      "Leistungs Schalter",
+      "LS"
+    ],
+    "stt_fehlhoerer": [
+      "Leistungschalter",
+      "Leistungss Schalter"
+    ],
+    "tags": [
+      "grid",
+      "betriebsmittel"
+    ]
+  },
+  {
+    "term": "Trennschalter",
+    "kategorie": "Grid / Betriebsmittel",
+    "definition_kurz": "Schalter zur galvanischen Trennung im stromlosen Zustand.",
+    "definition_lang": "Schaltgeraet das sichtbare Trennstrecken herstellt, darf nur stromlos geschaltet werden.",
+    "preferred_tts": "Trennschalter",
+    "stt_varianten": [
+      "Trennschalter",
+      "Trenn Schalter",
+      "Trenner"
+    ],
+    "stt_fehlhoerer": [
+      "Trenschalter",
+      "Trennschlater"
+    ],
+    "synonyme": [
+      "Trenner"
+    ],
+    "tags": [
+      "grid",
+      "betriebsmittel"
+    ]
+  },
+  {
+    "term": "Sammelschiene",
+    "kategorie": "Grid / Betriebsmittel",
+    "definition_kurz": "Leitfaehige Schiene zur Zusammenfuehrung mehrerer Abgaenge.",
+    "definition_lang": "Zentraler Knotenpunkt in Schaltanlagen zur Verbindung mehrerer Abzweige.",
+    "preferred_tts": "Sammelschiene",
+    "stt_varianten": [
+      "Sammelschiene",
+      "Sammel Schiene"
+    ],
+    "stt_fehlhoerer": [
+      "Samelschiene",
+      "Sammelschiehne"
+    ],
+    "tags": [
+      "grid",
+      "betriebsmittel"
+    ]
+  },
+  {
+    "term": "Wandler",
+    "kategorie": "Grid / Messtechnik",
+    "definition_kurz": "Geraet zur Messwertumformung (Strom oder Spannung).",
+    "definition_lang": "Strom- oder Spannungswandler zur galvanisch getrennten Messwerterfassung.",
+    "preferred_tts": "Wandler",
+    "stt_varianten": [
+      "Wandler",
+      "Stromwandler",
+      "Spannungswandler"
+    ],
+    "stt_fehlhoerer": [
+      "Wanlder",
+      "Wandeler"
+    ],
+    "tags": [
+      "grid",
+      "messtechnik"
+    ]
+  },
+  {
+    "term": "Kurzschlussanzeiger",
+    "kategorie": "Grid / Schutz",
+    "definition_kurz": "Geraet zur Lokalisierung von Kurzschluessen im Netz.",
+    "definition_lang": "Anzeiger der bei Kurzschlussstroemen ausloest und die Fehlerortung beschleunigt.",
+    "preferred_tts": "Kurzschlussanzeiger",
+    "stt_varianten": [
+      "Kurzschlussanzeiger",
+      "Kurzschluss Anzeiger",
+      "KSA"
+    ],
+    "stt_fehlhoerer": [
+      "Kurzschlusanzeiger",
+      "Kurzschlussanziger"
+    ],
+    "synonyme": [
+      "KSA",
+      "Fault Passage Indicator"
+    ],
+    "tags": [
+      "grid",
+      "schutz"
+    ]
+  },
+  {
+    "term": "Erdschluss",
+    "kategorie": "Grid / Fehler",
+    "definition_kurz": "Unbeabsichtigte Verbindung eines Leiters mit Erde.",
+    "definition_lang": "Fehler bei dem ein spannungsfuehrender Leiter Kontakt zur Erde hat.",
+    "preferred_tts": "Erdschluss",
+    "stt_varianten": [
+      "Erdschluss",
+      "Erd Schluss"
+    ],
+    "stt_fehlhoerer": [
+      "Ertschluss",
+      "Erdschlus",
+      "Erdschuss"
+    ],
+    "tags": [
+      "grid",
+      "fehler"
+    ]
+  },
+  {
+    "term": "Schutzrelais",
+    "kategorie": "Grid / Schutz",
+    "definition_kurz": "Relais zur Ausloesung von Schaltern bei Stoerungen.",
+    "definition_lang": "Elektronisches oder elektromechanisches Geraet das Fehler erkennt und Schalter ausloest.",
+    "preferred_tts": "Schutzrelais",
+    "stt_varianten": [
+      "Schutzrelais",
+      "Schutz Relais"
+    ],
+    "stt_fehlhoerer": [
+      "Schutzrele",
+      "Schutzrelays"
+    ],
+    "synonyme": [
+      "Relais",
+      "Protection Relay"
+    ],
+    "tags": [
+      "grid",
+      "schutz"
+    ]
+  }
+]

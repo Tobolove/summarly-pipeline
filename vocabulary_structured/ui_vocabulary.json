@@ -1,0 +1,56 @@
+[
+  {
+    "term": "Kontext-Slider",
+    "kategorie": "UI / Chat",
+    "definition_kurz": "Regler zur Steuerung des Kontextumfangs fuer Antworten.",
+    "preferred_tts": "„Kontext-Slider“",
+    "stt_fehlhoerer": [
+      "Leiter",
+      "Slighter",
+      "Sliderkontext"
+    ],
+    "tags": [
+      "ui",
+      "chat"
+    ]
+  },
+  {
+    "term": "Web-GUI",
+    "kategorie": "UI",
+    "definition_kurz": "Web-Oberflaeche der SGOP fuer Bedienung und Uebersicht. (vivavis)",
+    "preferred_tts": "„Web G-U-I“",
+    "stt_fehlhoerer": [
+      "Web GUI als „Web Guy“, Web Dschi-U-I"
+    ],
+    "tags": [
+      "ui"
+    ]
+  },
+  {
+    "term": "Heatmap",
+    "kategorie": "Visualisierung",
+    "definition_kurz": "Farbkarte zur schnellen Erkennung von Hotspots im Netz. (sgop.global)",
+    "preferred_tts": "„Heatmap“",
+    "stt_fehlhoerer": [
+      "Hit Map",
+      "Heat Map"
+    ],
+    "tags": [
+      "dashboard",
+      "heatmap"
+    ]
+  },
+  {
+    "term": "VIVAVIS Dashboard",
+    "kategorie": "UI / Produkt",
+    "definition_kurz": "Dashboard-Loesung im Portfolio. (vivavis)",
+    "preferred_tts": "„VIVAVIS Dashboard“",
+    "stt_fehlhoerer": [
+      "Viva vis Dashboard",
+      "Vivavis Datschbord"
+    ],
+    "tags": [
+      "effizienz"
+    ]
+  }
+]

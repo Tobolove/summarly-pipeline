@@ -1,0 +1,82 @@
+[
+  {
+    "term": "Internet of Things",
+    "kategorie": "IoT",
+    "definition_kurz": "Vernetzung vieler smarten Komponenten. (vivavis)",
+    "preferred_tts": "„Internet of Things“",
+    "stt_fehlhoerer": [
+      "Internet of Fings"
+    ],
+    "tags": [
+      "compliance"
+    ]
+  },
+  {
+    "term": "IoT",
+    "kategorie": "IoT",
+    "definition_kurz": "Abkuerzung fuer Internet of Things. (vivavis)",
+    "preferred_tts": "„I-O-T“",
+    "stt_fehlhoerer": [
+      "IOT als Wort",
+      "I O D"
+    ],
+    "tags": [
+      "iot"
+    ]
+  },
+  {
+    "term": "Azure",
+    "kategorie": "Cloud",
+    "definition_kurz": "Cloud Plattform von Microsoft.",
+    "preferred_tts": "„Aschur“ (deutsch angenaehert)",
+    "tts_varianten": [
+      "Aeh-schuhr“ (wenn ihr das so wollt)"
+    ],
+    "stt_fehlhoerer": [
+      "Asur",
+      "Azur"
+    ],
+    "tags": [
+      "devops"
+    ]
+  },
+  {
+    "term": "AKS",
+    "kategorie": "Cloud / Kubernetes",
+    "definition_kurz": "Azure Kubernetes Service.",
+    "preferred_tts": "„A-K-S“",
+    "stt_fehlhoerer": [
+      "AKS als „Achs“, A X S"
+    ],
+    "tags": [
+      "cloud"
+    ]
+  },
+  {
+    "term": "Azure Application Gateway",
+    "kategorie": "Cloud / Edge",
+    "definition_kurz": "Layer-7 Load Balancer, oft mit WAF kombiniert.",
+    "preferred_tts": "„Azure Application Gateway“",
+    "stt_fehlhoerer": [
+      "Application Gateaway",
+      "Gateway als „Gate way“"
+    ],
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "term": "Azure Front Door",
+    "kategorie": "Cloud / Edge",
+    "definition_kurz": "Globaler Entry Point, CDN und WAF Optionen.",
+    "preferred_tts": "„Azure Front Door“",
+    "stt_fehlhoerer": [
+      "Frontdoor",
+      "From Door"
+    ],
+    "tags": [
+      "azure",
+      "edge"
+    ]
+  }
+]

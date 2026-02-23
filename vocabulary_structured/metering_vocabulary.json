@@ -1,0 +1,187 @@
+[
+  {
+    "term": "IDSpecto.DAYOS",
+    "kategorie": "Metering / Plattform",
+    "definition_kurz": "Metering Plattform im Portfolio. (vivavis)",
+    "preferred_tts": "„I-D-Specto Day-OS“ (oder „Dei-Os“, je nach intern)",
+    "stt_fehlhoerer": [
+      "ID Spekto",
+      "Dayos",
+      "Dajos"
+    ],
+    "tags": [
+      "ui"
+    ]
+  },
+  {
+    "term": "METER&CONTROL",
+    "kategorie": "Metering",
+    "definition_kurz": "Smarte Zaehler im Portfolio. (vivavis)",
+    "preferred_tts": "„Meter and Control“ (deutsch gesprochen)",
+    "stt_fehlhoerer": [
+      "Meter Control",
+      "Mieter Control"
+    ],
+    "tags": [
+      "metering"
+    ]
+  },
+  {
+    "term": "Smart Meter",
+    "kategorie": "Metering / Zaehler",
+    "definition_kurz": "Intelligenter Stromzaehler mit Kommunikationsfaehigkeit.",
+    "definition_lang": "Digitaler Zaehler zur Verbrauchserfassung mit Fernauslesung und bidirektionaler Kommunikation.",
+    "preferred_tts": "Smart Meter",
+    "stt_varianten": [
+      "Smart Meter",
+      "Smartmeter",
+      "intelligenter Zaehler"
+    ],
+    "stt_fehlhoerer": [
+      "Schmartmeter",
+      "Smart Meeter",
+      "Smart Mieter"
+    ],
+    "synonyme": [
+      "intelligenter Zaehler",
+      "iMSys"
+    ],
+    "tags": [
+      "metering",
+      "zaehler"
+    ]
+  },
+  {
+    "term": "iMSys",
+    "kategorie": "Metering / System",
+    "definition_kurz": "Intelligentes Messsystem nach deutschem Messstellenbetriebsgesetz.",
+    "definition_lang": "Kombination aus Smart Meter Gateway und moderner Messeinrichtung fuer die Energiewende.",
+    "preferred_tts": "I-M-Sys",
+    "stt_varianten": [
+      "iMSys",
+      "IMSys",
+      "intelligentes Messsystem"
+    ],
+    "stt_fehlhoerer": [
+      "IMSYS",
+      "I-M-Sis",
+      "Imsiss"
+    ],
+    "tags": [
+      "metering",
+      "regulierung"
+    ]
+  },
+  {
+    "term": "Smart Meter Gateway",
+    "kategorie": "Metering / Hardware",
+    "definition_kurz": "Sichere Kommunikationseinheit fuer intelligente Messsysteme.",
+    "definition_lang": "BSI-zertifiziertes Gateway zur verschluesselten Datenuebertragung zwischen Zaehler und Backend.",
+    "preferred_tts": "Smart Meter Gateway",
+    "stt_varianten": [
+      "Smart Meter Gateway",
+      "SMGW",
+      "Gateway"
+    ],
+    "stt_fehlhoerer": [
+      "Smart Meeter Gateway",
+      "Smart Meter Gaitway"
+    ],
+    "synonyme": [
+      "SMGW"
+    ],
+    "tags": [
+      "metering",
+      "hardware",
+      "security"
+    ]
+  },
+  {
+    "term": "MDM",
+    "kategorie": "Metering / System",
+    "definition_kurz": "Meter Data Management - System zur Zaehlerdatenverwaltung.",
+    "definition_lang": "Software zur Erfassung, Validierung und Verarbeitung von Zaehlerdaten.",
+    "preferred_tts": "M-D-M",
+    "stt_varianten": [
+      "MDM",
+      "M-D-M",
+      "Meter Data Management"
+    ],
+    "stt_fehlhoerer": [
+      "MBM",
+      "NDM",
+      "MDN"
+    ],
+    "tags": [
+      "metering",
+      "software"
+    ]
+  },
+  {
+    "term": "Lastprofil",
+    "kategorie": "Metering / Daten",
+    "definition_kurz": "Zeitlicher Verlauf des Stromverbrauchs.",
+    "definition_lang": "Kurve die den Leistungsbedarf ueber einen Zeitraum (Tag, Woche, Jahr) darstellt.",
+    "preferred_tts": "Lastprofil",
+    "stt_varianten": [
+      "Lastprofil",
+      "Last Profil",
+      "Lastgang"
+    ],
+    "stt_fehlhoerer": [
+      "Lasstprofil",
+      "Lastporfil",
+      "Lasst Profil"
+    ],
+    "synonyme": [
+      "Lastgang",
+      "Verbrauchsprofil"
+    ],
+    "tags": [
+      "metering",
+      "daten"
+    ]
+  },
+  {
+    "term": "Rollout",
+    "kategorie": "Metering / Projekt",
+    "definition_kurz": "Flaechendeckende Einfuehrung von Smart Metern.",
+    "definition_lang": "Systematischer Austausch konventioneller Zaehler durch intelligente Messsysteme.",
+    "preferred_tts": "Rollout",
+    "stt_varianten": [
+      "Rollout",
+      "Roll-out",
+      "Rollaut"
+    ],
+    "stt_fehlhoerer": [
+      "Rolaut",
+      "Roll out",
+      "Roulout"
+    ],
+    "tags": [
+      "metering",
+      "projekt"
+    ]
+  },
+  {
+    "term": "Zaehlpunkt",
+    "kategorie": "Metering / Organisation",
+    "definition_kurz": "Eindeutig identifizierter Messpunkt im Netz.",
+    "definition_lang": "Jeder Zaehlpunkt hat eine eindeutige Identifikationsnummer (Zaehlpunktbezeichnung).",
+    "preferred_tts": "Zaehlpunkt",
+    "stt_varianten": [
+      "Zaehlpunkt",
+      "Zaehl Punkt",
+      "Messpunkt"
+    ],
+    "stt_fehlhoerer": [
+      "Zehlpunkt",
+      "Zaelpunkt",
+      "Zählpunkt"
+    ],
+    "tags": [
+      "metering",
+      "organisation"
+    ]
+  }
+]

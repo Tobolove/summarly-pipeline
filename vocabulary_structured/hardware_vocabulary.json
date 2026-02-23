@@ -1,0 +1,95 @@
+[
+  {
+    "term": "Kundenstopper",
+    "kategorie": "Hardware / Display",
+    "definition_kurz": "Aufsteller, oft als Digital Signage.",
+    "preferred_tts": "„Kundenstopper“",
+    "stt_fehlhoerer": [
+      "Kunden Stopper",
+      "Kundenstoppern"
+    ],
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "term": "Digital Signage",
+    "kategorie": "Hardware / Marketing",
+    "definition_kurz": "Digitale Beschilderung mit Displays.",
+    "preferred_tts": "„Digital Signage“",
+    "stt_fehlhoerer": [
+      "Digital Sainage",
+      "Digital Signitsch"
+    ],
+    "tags": [
+      "hardware",
+      "content"
+    ]
+  },
+  {
+    "term": "ACOS 7-Serie",
+    "kategorie": "OT / Fernwirktechnik",
+    "definition_kurz": "Automatisierungs- und Fernwirktechnik Produktlinie. (vivavis)",
+    "preferred_tts": "„A-C-O-S sieben Serie“",
+    "stt_fehlhoerer": [
+      "Akos",
+      "ACOs",
+      "Akoss"
+    ],
+    "tags": [
+      "smartmeter"
+    ]
+  },
+  {
+    "term": "ACOS 750 SAS",
+    "kategorie": "OT / Stationsautomatisierung",
+    "definition_kurz": "Stationsautomatisierungskomponente. (vivavis)",
+    "preferred_tts": "„A-C-O-S sieben-fuenf-null S-A-S“",
+    "stt_fehlhoerer": [
+      "ACOS 750 als „sieben fuenfzig“, SAS als „sass“"
+    ],
+    "tags": [
+      "ot",
+      "scada"
+    ]
+  },
+  {
+    "term": "ACOS 300",
+    "kategorie": "OT / Schutztechnik",
+    "definition_kurz": "Schutztechnik-Komponente im Portfolio. (vivavis)",
+    "preferred_tts": "„A-C-O-S drei-null-null“",
+    "stt_fehlhoerer": [
+      "Akos dreihundert (Variante erlauben)"
+    ],
+    "tags": [
+      "ot"
+    ]
+  },
+  {
+    "term": "Operational Technology",
+    "kategorie": "OT",
+    "definition_kurz": "Betriebsnahe Systeme der kritischen Infrastruktur. (vivavis)",
+    "preferred_tts": "„Operational Technology“ (deutsch gesprochen)",
+    "stt_fehlhoerer": [
+      "Operation Technology",
+      "Optional Technology"
+    ],
+    "tags": [
+      "protection"
+    ]
+  },
+  {
+    "term": "Smart Grid Ready Schranksysteme",
+    "kategorie": "Hardware / Infrastruktur",
+    "definition_kurz": "Schranksysteme als Basis fuer Smart-Grid-faehige Installation. (vivavis)",
+    "preferred_tts": "„Smart Grid Ready Schranksysteme“",
+    "stt_fehlhoerer": [
+      "Schrank Systeme",
+      "Shrank"
+    ],
+    "tags": [
+      "security",
+      "service"
+    ]
+  }
+]

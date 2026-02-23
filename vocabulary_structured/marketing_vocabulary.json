@@ -1,0 +1,245 @@
+[
+  {
+    "term": "Access Request",
+    "kategorie": "Website / UX",
+    "definition_kurz": "Anfrageformular fuer Plattformzugang.",
+    "preferred_tts": "„Access Request“",
+    "tts_varianten": [
+      "Akses Rikwescht“ (deutsch angenaehert fuer TTS)"
+    ],
+    "stt_varianten": [
+      "Access Request",
+      "Zugang anfragen",
+      "Request Access"
+    ],
+    "stt_fehlhoerer": [
+      "Axis Request",
+      "Excess Request"
+    ],
+    "tags": [
+      "website",
+      "form"
+    ]
+  },
+  {
+    "term": "Management Summary",
+    "kategorie": "Marketing / Strategie",
+    "definition_kurz": "Kurzfassung fuer Entscheider.",
+    "preferred_tts": "„Management Summary“",
+    "stt_fehlhoerer": [
+      "Manager Summary",
+      "Management Sommarie"
+    ],
+    "tags": [
+      "strategie"
+    ]
+  },
+  {
+    "term": "Messaging-Framework",
+    "kategorie": "Marketing",
+    "definition_kurz": "Struktur fuer Kernbotschaften, Nutzen und Belege.",
+    "preferred_tts": "„Messaging-Framework“",
+    "stt_fehlhoerer": [
+      "Message Framework",
+      "Messing Framework"
+    ],
+    "tags": [
+      "messaging"
+    ]
+  },
+  {
+    "term": "Nutzenversprechen",
+    "kategorie": "Marketing",
+    "definition_kurz": "Was der Kunde konkret gewinnt.",
+    "preferred_tts": "„Nutzenversprechen“",
+    "stt_fehlhoerer": [
+      "Nutzen versprechen",
+      "Nutzenversprechung"
+    ],
+    "tags": [
+      "value"
+    ]
+  },
+  {
+    "term": "Proof Points",
+    "kategorie": "Marketing",
+    "definition_kurz": "Belege fuer Behauptungen.",
+    "preferred_tts": "„Proof Points“",
+    "stt_fehlhoerer": [
+      "Proofpoints",
+      "Pro Points",
+      "Proofpoint"
+    ],
+    "tags": [
+      "proof"
+    ]
+  },
+  {
+    "term": "Awareness",
+    "kategorie": "Funnel",
+    "definition_kurz": "Phase der ersten Aufmerksamkeit.",
+    "preferred_tts": "„Awareness“",
+    "stt_fehlhoerer": [
+      "Aware-ness",
+      "Awarenesss"
+    ],
+    "tags": [
+      "funnel"
+    ]
+  },
+  {
+    "term": "Consideration",
+    "kategorie": "Funnel",
+    "definition_kurz": "Phase der Abwaegung.",
+    "preferred_tts": "„Consideration“",
+    "stt_fehlhoerer": [
+      "Konsideration",
+      "Considerations"
+    ],
+    "tags": [
+      "funnel"
+    ]
+  },
+  {
+    "term": "CTA",
+    "kategorie": "Marketing",
+    "definition_kurz": "Handlungsaufforderung.",
+    "preferred_tts": "„C-T-A“",
+    "stt_fehlhoerer": [
+      "CTA als Wort",
+      "CDA"
+    ],
+    "tags": [
+      "conversion"
+    ]
+  },
+  {
+    "term": "Conversion Page",
+    "kategorie": "Website",
+    "definition_kurz": "Seite, die zu einer Aktion fuehrt.",
+    "preferred_tts": "„Conversion Page“",
+    "stt_fehlhoerer": [
+      "Konversion Page",
+      "Conversion Peitsch"
+    ],
+    "tags": [
+      "web"
+    ]
+  },
+  {
+    "term": "Sponsored Article",
+    "kategorie": "Marketing / Media",
+    "definition_kurz": "Bezahlter Artikel in einem Medium.",
+    "preferred_tts": "„Sponsored Article“",
+    "stt_fehlhoerer": [
+      "Sponsor Article",
+      "Sponsored Artikel"
+    ],
+    "tags": [
+      "media"
+    ]
+  },
+  {
+    "term": "Event Partnership",
+    "kategorie": "Marketing / Event",
+    "definition_kurz": "Kooperation mit Eventveranstalter oder Partner.",
+    "preferred_tts": "„Event Partnership“",
+    "stt_fehlhoerer": [
+      "Event Partnerschip",
+      "Even Partnership"
+    ],
+    "tags": [
+      "event"
+    ]
+  },
+  {
+    "term": "Rollup",
+    "kategorie": "Offline Marketing",
+    "definition_kurz": "Rollbanner fuer Messen und Events.",
+    "preferred_tts": "„Rollup“",
+    "stt_fehlhoerer": [
+      "Role-up",
+      "Roll ab"
+    ],
+    "tags": [
+      "offline"
+    ]
+  },
+  {
+    "term": "Direktmailing",
+    "kategorie": "Offline Marketing",
+    "definition_kurz": "Postsendung mit Angebot oder Info.",
+    "preferred_tts": "„Direktmailing“",
+    "stt_fehlhoerer": [
+      "Direkt Mailing",
+      "Direktmail"
+    ],
+    "tags": [
+      "offline"
+    ]
+  },
+  {
+    "term": "Abreissstreifen",
+    "kategorie": "Print",
+    "definition_kurz": "Perforierter Streifen zum Abtrennen.",
+    "preferred_tts": "„Abreissstreifen“",
+    "stt_fehlhoerer": [
+      "Abreiss Streifen",
+      "Abreissstreifen"
+    ],
+    "tags": [
+      "print"
+    ]
+  },
+  {
+    "term": "QR-Code",
+    "kategorie": "Print / Digital",
+    "definition_kurz": "Code zum Scannen, fuehrt meist zu URL.",
+    "preferred_tts": "„Q-R-Code“",
+    "stt_fehlhoerer": [
+      "QR Kode",
+      "Cure Code"
+    ],
+    "tags": [
+      "print",
+      "web"
+    ]
+  },
+  {
+    "term": "VIVAVIS TALK`s",
+    "kategorie": "Event / Webinar",
+    "definition_kurz": "Webinar-Reihe zur Niederspannungsnetzfuehrung mit SGOP. (vivavis)",
+    "preferred_tts": "„VIVAVIS Talks“",
+    "stt_fehlhoerer": [
+      "Talks als „Toks“, Talkss"
+    ],
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
+    "term": "GRID TRANSFORMATION DAY",
+    "kategorie": "Event",
+    "definition_kurz": "Event-Format der VIVAVIS Schweiz AG. (vivavis)",
+    "preferred_tts": "„Grid Transformation Day“",
+    "stt_fehlhoerer": [
+      "Great Transformation Day",
+      "Grid Transformation Dei"
+    ],
+    "tags": [
+      "webinar"
+    ]
+  },
+  {
+    "term": "Kontaktformular",
+    "kategorie": "Website / Conversion",
+    "definition_kurz": "Formular fuer Anfragen und Leads. (vivavis)",
+    "preferred_tts": "„Kontaktformular“",
+    "stt_fehlhoerer": [
+      "Kontakt Formular"
+    ],
+    "tags": [
+      "location"
+    ]
+  }
+]

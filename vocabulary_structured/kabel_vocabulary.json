@@ -1,0 +1,224 @@
+[
+  {
+    "term": "Kabelmuffe",
+    "kategorie": "Kabel / Verbindung",
+    "definition_kurz": "Verbindungs- und Isolationselement fuer Stromkabel.",
+    "definition_lang": "Schutzelement das elektrische Verbindungsstellen umschliesst und isoliert.",
+    "preferred_tts": "Kabelmuffe",
+    "stt_varianten": [
+      "Kabelmuffe",
+      "Kabel Muffe",
+      "Muffe"
+    ],
+    "stt_fehlhoerer": [
+      "Kabelmufe",
+      "Kabelmuff",
+      "Kable Muffe"
+    ],
+    "synonyme": [
+      "Muffe",
+      "Kabelgarnitur"
+    ],
+    "tags": [
+      "kabel",
+      "verbindung"
+    ]
+  },
+  {
+    "term": "Verbindungsmuffe",
+    "kategorie": "Kabel / Verbindung",
+    "definition_kurz": "Muffe zur Verbindung gleicher Kabeltypen.",
+    "definition_lang": "Straight Joint - verbindet Kabel gleicher Bauart, auch mit unterschiedlichen Querschnitten.",
+    "preferred_tts": "Verbindungsmuffe",
+    "stt_varianten": [
+      "Verbindungsmuffe",
+      "Verbindungs Muffe"
+    ],
+    "stt_fehlhoerer": [
+      "Verbindungsmmuffe",
+      "Verbindunks Muffe",
+      "Verbindungs Mufe"
+    ],
+    "synonyme": [
+      "Straight Joint"
+    ],
+    "tags": [
+      "kabel",
+      "verbindung"
+    ]
+  },
+  {
+    "term": "Uebergangsmuffe",
+    "kategorie": "Kabel / Verbindung",
+    "definition_kurz": "Muffe zur Verbindung unterschiedlicher Kabeltypen.",
+    "definition_lang": "Transition Joint - verbindet Kabel unterschiedlicher Bauart, z.B. Kunststoff- und Massekabel.",
+    "preferred_tts": "Uebergangsmuffe",
+    "stt_varianten": [
+      "Uebergangsmuffe",
+      "Uebergangs Muffe"
+    ],
+    "stt_fehlhoerer": [
+      "Uebegrangsmuffe",
+      "Ueberganks Muffe"
+    ],
+    "synonyme": [
+      "Transition Joint"
+    ],
+    "tags": [
+      "kabel",
+      "verbindung"
+    ]
+  },
+  {
+    "term": "Abzweigmuffe",
+    "kategorie": "Kabel / Verbindung",
+    "definition_kurz": "Muffe zum Abzweigen eines Kabels von einer Hauptleitung.",
+    "definition_lang": "Branch Joint - ermoeglicht das Abzweigen eines Kabels beliebiger Bauart von einer durchgehenden Kabelstrecke.",
+    "preferred_tts": "Abzweigmuffe",
+    "stt_varianten": [
+      "Abzweigmuffe",
+      "Abzweig Muffe"
+    ],
+    "stt_fehlhoerer": [
+      "Abzweigmmuffe",
+      "Abzweik Muffe",
+      "Abzweig Mufe"
+    ],
+    "synonyme": [
+      "Branch Joint"
+    ],
+    "tags": [
+      "kabel",
+      "verbindung"
+    ]
+  },
+  {
+    "term": "Giessharzmuffe",
+    "kategorie": "Kabel / Verbindung",
+    "definition_kurz": "Mit Giessharz vergossene, besonders robuste Kabelmuffe.",
+    "definition_lang": "Extrem widerstandsfaehige Muffe die durch Verguss mit Kunstharz versiegelt wird.",
+    "preferred_tts": "Giessharzmuffe",
+    "stt_varianten": [
+      "Giessharzmuffe",
+      "Giessharz Muffe",
+      "Giessmuffe"
+    ],
+    "stt_fehlhoerer": [
+      "Giesharzmuffe",
+      "Gissharzmuffe",
+      "Giesharz Mufe"
+    ],
+    "tags": [
+      "kabel",
+      "verbindung"
+    ]
+  },
+  {
+    "term": "Schrumpfmuffe",
+    "kategorie": "Kabel / Verbindung",
+    "definition_kurz": "Durch Waerme schrumpfende Kabelmuffe.",
+    "definition_lang": "Warmschrumpfmuffe die durch Hitzeeinwirkung dicht um das Kabel schrumpft.",
+    "preferred_tts": "Schrumpfmuffe",
+    "stt_varianten": [
+      "Schrumpfmuffe",
+      "Schrumpf Muffe",
+      "Warmschrumpfmuffe"
+    ],
+    "stt_fehlhoerer": [
+      "Schrumfmuffe",
+      "Schrumpf Mufe",
+      "Schrumbfmuffe"
+    ],
+    "synonyme": [
+      "Warmschrumpfmuffe"
+    ],
+    "tags": [
+      "kabel",
+      "verbindung"
+    ]
+  },
+  {
+    "term": "Erdkabel",
+    "kategorie": "Kabel / Typ",
+    "definition_kurz": "Im Erdreich verlegtes Stromkabel.",
+    "definition_lang": "Kabel fuer die unterirdische Verlegung, meist mit besonderem Schutzmantel.",
+    "preferred_tts": "Erdkabel",
+    "stt_varianten": [
+      "Erdkabel",
+      "Erd Kabel"
+    ],
+    "stt_fehlhoerer": [
+      "Ertkabel",
+      "Ert Kabel",
+      "Erdkabeln"
+    ],
+    "tags": [
+      "kabel",
+      "typ"
+    ]
+  },
+  {
+    "term": "VPE-Kabel",
+    "kategorie": "Kabel / Typ",
+    "definition_kurz": "Vernetztes Polyethylen-Kabel fuer Mittel- und Hochspannung.",
+    "definition_lang": "Modernes Kunststoffkabel mit hoher thermischer Belastbarkeit.",
+    "preferred_tts": "V-P-E-Kabel",
+    "stt_varianten": [
+      "VPE-Kabel",
+      "VPE Kabel",
+      "Kunststoffkabel"
+    ],
+    "stt_fehlhoerer": [
+      "FPE-Kabel",
+      "VBE-Kabel",
+      "VPE Kabeln"
+    ],
+    "synonyme": [
+      "XLPE-Kabel"
+    ],
+    "tags": [
+      "kabel",
+      "typ"
+    ]
+  },
+  {
+    "term": "Kabelendverschluss",
+    "kategorie": "Kabel / Anschluss",
+    "definition_kurz": "Abschluss eines Kabels an seinem Ende.",
+    "definition_lang": "Garnitur die das Kabelende abdichtet und den Anschluss an Schaltanlagen ermoeglicht.",
+    "preferred_tts": "Kabelendverschluss",
+    "stt_varianten": [
+      "Kabelendverschluss",
+      "Kabel Endverschluss"
+    ],
+    "stt_fehlhoerer": [
+      "Kabelentverschluss",
+      "Kabellendverschluss"
+    ],
+    "tags": [
+      "kabel",
+      "anschluss"
+    ]
+  },
+  {
+    "term": "Kabeltrasse",
+    "kategorie": "Kabel / Infrastruktur",
+    "definition_kurz": "Geplanter Verlauf einer Kabelstrecke.",
+    "definition_lang": "Definierter Weg fuer die Verlegung von Kabeln, inklusive Dokumentation.",
+    "preferred_tts": "Kabeltrasse",
+    "stt_varianten": [
+      "Kabeltrasse",
+      "Kabel Trasse",
+      "Trassenführung"
+    ],
+    "stt_fehlhoerer": [
+      "Kabeltrasse",
+      "Kabeltrase",
+      "Kabel Trase"
+    ],
+    "tags": [
+      "kabel",
+      "infrastruktur"
+    ]
+  }
+]

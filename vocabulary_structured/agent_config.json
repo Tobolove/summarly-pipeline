@@ -1,0 +1,296 @@
+{
+  "version": "1.0",
+  "description": "VIVAVIS Vocabulary Tools - Strukturierte Vokabular-Sammlungen nach Themenbereichen",
+  "tools": {
+    "SGOP": {
+      "name": "SGOP_VOCABULARY",
+      "description": "SGOP/VIVAVIS-Begriffe: Produkte, Module, Plattformen",
+      "vocabulary_file": "sgop_vocabulary.json",
+      "lookup_file": "sgop_stt_lookup.json",
+      "entry_count": 14,
+      "keywords": [
+        "SGOP",
+        "VIVAVIS",
+        "SGOP World",
+        "Grid Transformation Assessment",
+        "Usability Test",
+        "SmartBase",
+        "SmartDisplay",
+        "SmartControl",
+        "SmartPreview",
+        "HIGH-LEIT"
+      ]
+    },
+    "KONZEPT": {
+      "name": "KONZEPT_VOCABULARY",
+      "description": "Konzept-Begriffe: Architektur, Zielgruppen, Definitionen",
+      "vocabulary_file": "konzept_vocabulary.json",
+      "lookup_file": "konzept_stt_lookup.json",
+      "entry_count": 4,
+      "keywords": [
+        "Insiders",
+        "digitaler Zwilling",
+        "Regelkreis",
+        "API Gateway"
+      ]
+    },
+    "MARKETING": {
+      "name": "MARKETING_VOCABULARY",
+      "description": "Marketing-Begriffe: Events, Medien, Funnel, Website",
+      "vocabulary_file": "marketing_vocabulary.json",
+      "lookup_file": "marketing_stt_lookup.json",
+      "entry_count": 18,
+      "keywords": [
+        "Access Request",
+        "Management Summary",
+        "Messaging-Framework",
+        "Nutzenversprechen",
+        "Proof Points",
+        "Awareness",
+        "Consideration",
+        "CTA",
+        "Conversion Page",
+        "Sponsored Article"
+      ]
+    },
+    "GRID": {
+      "name": "GRID_VOCABULARY",
+      "description": "Grid-Begriffe: Netzbetrieb, Schaltanlagen, Umspannwerke, Schutz",
+      "vocabulary_file": "grid_vocabulary.json",
+      "lookup_file": "grid_stt_lookup.json",
+      "entry_count": 27,
+      "keywords": [
+        "DSO",
+        "TSO",
+        "LV",
+        "MV",
+        "Smart Meter Rollout",
+        "DER",
+        "Grid Congestion",
+        "Lastflussrechnung",
+        "Engpasserkennung",
+        "Netzvertraeglichkeit"
+      ]
+    },
+    "ORGANISATION": {
+      "name": "ORGANISATION_VOCABULARY",
+      "description": "Organisations-Begriffe: Prozesse, Betrieb, Compliance",
+      "vocabulary_file": "organisation_vocabulary.json",
+      "lookup_file": "organisation_stt_lookup.json",
+      "entry_count": 10,
+      "keywords": [
+        "Anschlussgesuch",
+        "A-B-C Priorisierung",
+        "Deadline",
+        "Verantwortlichkeiten",
+        "Executive Management",
+        "Netzanschlusspruefung",
+        "Bereitschaftsdienst",
+        "Zettelwirtschaft",
+        "Whistleblower Hinweisgebersystem",
+        "Versorgungssicherheit"
+      ]
+    },
+    "UI": {
+      "name": "UI_VOCABULARY",
+      "description": "UI-Begriffe: Visualisierung, Chat-Interface, Display-Komponenten",
+      "vocabulary_file": "ui_vocabulary.json",
+      "lookup_file": "ui_stt_lookup.json",
+      "entry_count": 4,
+      "keywords": [
+        "Kontext-Slider",
+        "Web-GUI",
+        "Heatmap",
+        "VIVAVIS Dashboard"
+      ]
+    },
+    "IT": {
+      "name": "IT_VOCABULARY",
+      "description": "IT-Begriffe: Kubernetes, DevOps, Networking, IAM, Deployment",
+      "vocabulary_file": "it_vocabulary.json",
+      "lookup_file": "it_stt_lookup.json",
+      "entry_count": 25,
+      "keywords": [
+        "JWT",
+        "Keycloak",
+        "Cloudflare Tunnel",
+        "Docker Container",
+        "„Das ist ein starker Trust-Frame im Messaging.“ (vivavis)",
+        "K8s",
+        "Kubernetes Cluster",
+        "Control Plane",
+        "Node",
+        "Pod"
+      ]
+    },
+    "HARDWARE": {
+      "name": "HARDWARE_VOCABULARY",
+      "description": "Hardware-Begriffe: OT, Fernwirktechnik, Displays, Infrastruktur",
+      "vocabulary_file": "hardware_vocabulary.json",
+      "lookup_file": "hardware_stt_lookup.json",
+      "entry_count": 7,
+      "keywords": [
+        "Kundenstopper",
+        "Digital Signage",
+        "ACOS 7-Serie",
+        "ACOS 750 SAS",
+        "ACOS 300",
+        "Operational Technology",
+        "Smart Grid Ready Schranksysteme"
+      ]
+    },
+    "SECURITY": {
+      "name": "SECURITY_VOCABULARY",
+      "description": "Security-Begriffe: OAuth, JWT, OIDC, Authentifizierung, Verschluesselung",
+      "vocabulary_file": "security_vocabulary.json",
+      "lookup_file": "security_stt_lookup.json",
+      "entry_count": 34,
+      "keywords": [
+        "End-to-End-Verschluesselung",
+        "TLS 1.2 / TLS 1.3",
+        "ISO 27001",
+        "OT-Sicherheit",
+        "Operational Technology-Security Bulletin",
+        "RBAC",
+        "Service Account",
+        "Secret",
+        "Azure WAF",
+        "WAF"
+      ]
+    },
+    "ALLGEMEIN": {
+      "name": "ALLGEMEIN_VOCABULARY",
+      "description": "Allgemeine Begriffe ohne spezifische Kategorie",
+      "vocabulary_file": "allgemein_vocabulary.json",
+      "lookup_file": "allgemein_stt_lookup.json",
+      "entry_count": 259,
+      "keywords": [
+        "Soll „HIGH-LEIT“ als „High Leit“ gesprochen werden, oder sagt ihr intern „High Light“ (wie das englische Wort)?",
+        "„Die Smart Grid Operation Platform heisst bei uns SGOP.“ (vivavis)",
+        "„SGOP schliesst den Regelkreis bis zur netzdienlichen Steuerung.“ (vivavis)",
+        "„LightControl ist der kompakte Einstieg.“ (sgop.global)",
+        "„LightControl zielt auf regulatorische Anforderungen.“ (sgop.global)",
+        "„LightDisplay ist ein Angebot im Einstiegspaket.“ (sgop.global)",
+        "„LightDisplay ist fuer schnelle Transparenz gedacht.“ (sgop.global)",
+        "„SmartDisplay zeigt Netzlasten in Echtzeit.“ (sgop.global)",
+        "„SmartDisplay nutzt Heatmaps auf dem digitalen Zwilling.“ (sgop.global)",
+        "„Heatmaps zeigen Hotspots im Niederspannungsnetz.“ (sgop.global)"
+      ]
+    },
+    "METERING": {
+      "name": "METERING_VOCABULARY",
+      "description": "Metering-Begriffe: Smart Meter, iMSys, Zaehler, Lastprofile, MDM",
+      "vocabulary_file": "metering_vocabulary.json",
+      "lookup_file": "metering_stt_lookup.json",
+      "entry_count": 9,
+      "keywords": [
+        "IDSpecto.DAYOS",
+        "METER&CONTROL",
+        "Smart Meter",
+        "iMSys",
+        "Smart Meter Gateway",
+        "MDM",
+        "Lastprofil",
+        "Rollout",
+        "Zaehlpunkt"
+      ]
+    },
+    "ORT": {
+      "name": "ORT_VOCABULARY",
+      "description": "Orte: Standorte, Regionen",
+      "vocabulary_file": "ort_vocabulary.json",
+      "lookup_file": "ort_stt_lookup.json",
+      "entry_count": 1,
+      "keywords": [
+        "Baden-Daettwil"
+      ]
+    },
+    "CLOUD": {
+      "name": "CLOUD_VOCABULARY",
+      "description": "Cloud-Begriffe: Cloud-Plattformen, Edge Computing, IoT",
+      "vocabulary_file": "cloud_vocabulary.json",
+      "lookup_file": "cloud_stt_lookup.json",
+      "entry_count": 6,
+      "keywords": [
+        "Internet of Things",
+        "IoT",
+        "Azure",
+        "AKS",
+        "Azure Application Gateway",
+        "Azure Front Door"
+      ]
+    },
+    "WEB": {
+      "name": "WEB_VOCABULARY",
+      "description": "Web-Begriffe: Frontend, Backend, APIs, HTTP, WebSockets, CORS",
+      "vocabulary_file": "web_vocabulary.json",
+      "lookup_file": "web_stt_lookup.json",
+      "entry_count": 36,
+      "keywords": [
+        "„WAF und DDoS sind komplementaer.“",
+        "Long Polling",
+        "Session",
+        "Cookie",
+        "Preflight",
+        "Webhook",
+        "Idempotenz",
+        "SSE",
+        "WebSocket",
+        "Streaming Response"
+      ]
+    },
+    "INTERN": {
+      "name": "INTERN_VOCABULARY",
+      "description": "Interne Tools: AI-Tools, Entwicklungs-Tools, Dokumentation",
+      "vocabulary_file": "intern_vocabulary.json",
+      "lookup_file": "intern_stt_lookup.json",
+      "entry_count": 6,
+      "keywords": [
+        "„Alerting ist Teil davon.“",
+        "„Summarly ist der erste Schritt vor dem Briefing.“",
+        "„Tenderly erstellt die erste Antwortstruktur fürs Angebot.“",
+        "„Der Pull Request Reviewer prüft auch Breaking Changes.“",
+        "„Wir versionieren Agent Builder Konfigurationen.“",
+        "„Wir brauchen Observability pro Agentic Run.“"
+      ]
+    },
+    "NLT": {
+      "name": "NLT_VOCABULARY",
+      "description": "Netzleittechnik-Begriffe: SCADA, Fernwirktechnik, Leitstelle, RTU",
+      "vocabulary_file": "nlt_vocabulary.json",
+      "lookup_file": "nlt_stt_lookup.json",
+      "entry_count": 10,
+      "keywords": [
+        "Netzleitsystem",
+        "SCADA",
+        "Fernwirktechnik",
+        "RTU",
+        "Netzleitstelle",
+        "Lastflussberechnung",
+        "Schalthandlung",
+        "HEO",
+        "Topologie",
+        "Grenzwertueberwachung"
+      ]
+    },
+    "KABEL": {
+      "name": "KABEL_VOCABULARY",
+      "description": "Kabel-Begriffe: Muffen, Erdkabel, VPE-Kabel, Kabeltrassen",
+      "vocabulary_file": "kabel_vocabulary.json",
+      "lookup_file": "kabel_stt_lookup.json",
+      "entry_count": 10,
+      "keywords": [
+        "Kabelmuffe",
+        "Verbindungsmuffe",
+        "Uebergangsmuffe",
+        "Abzweigmuffe",
+        "Giessharzmuffe",
+        "Schrumpfmuffe",
+        "Erdkabel",
+        "VPE-Kabel",
+        "Kabelendverschluss",
+        "Kabeltrasse"
+      ]
+    }
+  }
+}

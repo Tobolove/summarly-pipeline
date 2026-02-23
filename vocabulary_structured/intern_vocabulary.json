@@ -1,0 +1,184 @@
+[
+  {
+    "term": "„Alerting ist Teil davon.“",
+    "term_canonical": "Summarly",
+    "kategorie": "Internes Tool",
+    "definition_kurz": "Tool für Zusammenfassungen.",
+    "definition_lang": "Interner Service, der Inhalte verdichtet und als Summary ausgibt.",
+    "preferred_tts": "„Summerly“",
+    "tts_varianten": [
+      "Summarly“ (nah an Schreibweise), „Sammarly“ (toleriert)"
+    ],
+    "stt_varianten": [
+      "Summarly",
+      "Summerly",
+      "summarli",
+      "summerli"
+    ],
+    "stt_fehlhoerer": [
+      "Summary",
+      "Summery",
+      "Sommerli",
+      "Somali“"
+    ],
+    "synonyme": [
+      "Summary Tool",
+      "Zusammenfasser"
+    ],
+    "tags": [
+      "ops"
+    ]
+  },
+  {
+    "term": "„Summarly ist der erste Schritt vor dem Briefing.“",
+    "term_canonical": "Tenderly",
+    "kategorie": "Internes Tool",
+    "definition_kurz": "Tool für Ausschreibungen und Tender-Workflows.",
+    "definition_lang": "Unterstützt Erfassung, Strukturierung, Bewertung oder Aufbereitung von Ausschreibungen.",
+    "preferred_tts": "„Tenderly“ (deutsch gesprochen)",
+    "tts_varianten": [
+      "Tender-li“ (klar getrennt)"
+    ],
+    "stt_varianten": [
+      "Tenderly",
+      "tenderly"
+    ],
+    "stt_fehlhoerer": [
+      "Tender Lee",
+      "Tenderlye",
+      "Tender",
+      "Tendery“"
+    ],
+    "synonyme": [
+      "Tender Tool",
+      "Ausschreibungs-Tool"
+    ],
+    "do_not_use": "„Summary“ als Toolname, wenn ihr bewusst „Summarly“ brandet.",
+    "tags": [
+      "internal",
+      "summarization"
+    ]
+  },
+  {
+    "term": "„Tenderly erstellt die erste Antwortstruktur fürs Angebot.“",
+    "term_canonical": "Pull Request Reviewer",
+    "kategorie": "Internes Tool / Dev",
+    "definition_kurz": "Automatisierter Code-Review für Pull Requests.",
+    "definition_lang": "Prüft PRs auf Stil, Bugs, Security, Tests, und gibt Review-Kommentare aus.",
+    "preferred_tts": "„Pull Request Reviewer“",
+    "tts_varianten": [
+      "Pull Request Review-er“ (leichte Trennung), „P-R Reviewer“ (nur wenn ihr das so sagt)"
+    ],
+    "stt_varianten": [
+      "Pull Request Reviewer",
+      "PR Reviewer",
+      "Pull-Request-Reviewer"
+    ],
+    "stt_fehlhoerer": [
+      "Pull Request Revue",
+      "Pull Request Provider",
+      "P R Reviewer“ als Textsalat"
+    ],
+    "synonyme": [
+      "PR Reviewer",
+      "Code Review Bot"
+    ],
+    "do_not_use": "„Tender“ allein, wenn es spezifisch das Tool meint.",
+    "tags": [
+      "internal",
+      "tender"
+    ]
+  },
+  {
+    "term": "„Der Pull Request Reviewer prüft auch Breaking Changes.“",
+    "term_canonical": "Agent Builder",
+    "kategorie": "Internes Tool / AI",
+    "definition_kurz": "Tool zum Erstellen einzelner Agents.",
+    "definition_lang": "UI oder Framework, um Agent-Prompts, Tools, Rechte und Flows zu konfigurieren.",
+    "preferred_tts": "„Agent Builder“",
+    "tts_varianten": [
+      "Ätschent Builder“ (toleriert, falls TTS sonst stolpert)"
+    ],
+    "stt_varianten": [
+      "Agent Builder",
+      "Agent-Builder"
+    ],
+    "stt_fehlhoerer": [
+      "Agenda Builder",
+      "Engine Builder",
+      "Agent Bilder"
+    ],
+    "synonyme": [
+      "Agent-Konfigurator",
+      "Agent Designer"
+    ],
+    "do_not_use": "„Reviewer Agent“ wenn ihr den offiziellen Namen behalten wollt.",
+    "tags": [
+      "internal",
+      "dev",
+      "code"
+    ]
+  },
+  {
+    "term": "„Wir versionieren Agent Builder Konfigurationen.“",
+    "term_canonical": "Agentic Builder",
+    "kategorie": "Internes Tool / AI",
+    "definition_kurz": "Tool für agentische Workflows und Multi-Step Ausführung.",
+    "definition_lang": "Orchestrierung für Agents, inklusive Planung, Tool-Calls, Memory, Evaluations und Routing.",
+    "preferred_tts": "„Agentic Builder“",
+    "tts_varianten": [
+      "Agentik Builder“ (deutsch angenähert), „Ätschentik Builder“ (toleriert)"
+    ],
+    "stt_varianten": [
+      "Agentic Builder",
+      "Agentic-Builder",
+      "agentik builder"
+    ],
+    "stt_fehlhoerer": [
+      "Agent Builder",
+      "Agenda Builder",
+      "Agentik Bilder"
+    ],
+    "synonyme": [
+      "Agent Orchestrator",
+      "Workflow Builder"
+    ],
+    "do_not_use": "„Agentic Builder“ wenn es ein anderes Tool ist.",
+    "tags": [
+      "internal",
+      "ai",
+      "agents"
+    ]
+  },
+  {
+    "term": "„Wir brauchen Observability pro Agentic Run.“",
+    "term_canonical": "DocLens",
+    "kategorie": "Internes Tool / Dokumente",
+    "definition_kurz": "Tool zum Extrahieren, Analysieren und Strukturieren von Dokumenten.",
+    "definition_lang": "Nimmt PDFs oder Scans, erkennt Struktur, extrahiert Felder und erzeugt nutzbare Daten.",
+    "preferred_tts": "„DocLens“ (ein Wort)",
+    "tts_varianten": [
+      "Dock Lens“ (toleriert)"
+    ],
+    "stt_varianten": [
+      "DocLens",
+      "Doc Lens",
+      "docklens"
+    ],
+    "stt_fehlhoerer": [
+      "Dog Lens",
+      "Docklands",
+      "Dokument Lens"
+    ],
+    "synonyme": [
+      "Document Extractor",
+      "Doc Extract"
+    ],
+    "do_not_use": "„Agent Builder“ wenn ihr explizit das agentische Tool meint.",
+    "tags": [
+      "internal",
+      "ai",
+      "orchestration"
+    ]
+  }
+]

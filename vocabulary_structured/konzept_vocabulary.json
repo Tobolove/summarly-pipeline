@@ -1,0 +1,64 @@
+[
+  {
+    "term": "Insiders",
+    "kategorie": "Zielgruppe",
+    "definition_kurz": "Interessierte Personen/Organisationen mit fruehem Zugang.",
+    "preferred_tts": "„Insiders“ (englisch, aber deutsch rund)",
+    "stt_varianten": [
+      "Insiders",
+      "Insider",
+      "SGOP Insiders"
+    ],
+    "stt_fehlhoerer": [
+      "Insaiters",
+      "Insiderss",
+      "Insiderz"
+    ],
+    "do_not_use": "„Insider“ wenn ihr bewusst die englische Form als Label nutzt.",
+    "tags": [
+      "zielgruppe"
+    ]
+  },
+  {
+    "term": "digitaler Zwilling",
+    "kategorie": "Konzept",
+    "definition_kurz": "Abbild des Netzes als digitales Modell fuer Analyse und Betrieb. (sgop.global)",
+    "preferred_tts": "„digitaler Zwilling“",
+    "stt_fehlhoerer": [
+      "digitaler zwingling"
+    ],
+    "tags": [
+      "modell",
+      "netz"
+    ]
+  },
+  {
+    "term": "Regelkreis",
+    "kategorie": "Konzept",
+    "definition_kurz": "Prozesskette von Datenerfassung bis Handlungsableitung als geschlossener Loop. (vivavis)",
+    "preferred_tts": "„Regelkreis“",
+    "stt_fehlhoerer": [
+      "Regel Kreis"
+    ],
+    "tags": [
+      "loop",
+      "prozess"
+    ]
+  },
+  {
+    "term": "API Gateway",
+    "kategorie": "Architektur",
+    "definition_kurz": "Einstiegspunkt fuer APIs, Routing, Auth, Rate Limits.",
+    "preferred_tts": "„API Gateway“",
+    "tts_varianten": [
+      "A-P-I Gateway“, „Ey Pi Ai Gateway“"
+    ],
+    "stt_fehlhoerer": [
+      "Gateway als „Gate way“, API Gate"
+    ],
+    "tags": [
+      "http",
+      "cache"
+    ]
+  }
+]
